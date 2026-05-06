@@ -1,0 +1,998 @@
+match_id,season,era,impact_era_label,batting_team,total_runs,total_wickets,run_rate,total_sixes,total_fours,powerplay_runs,middle_overs_runs,death_overs_runs,high_score_180,high_score_200,high_score_220,high_score_250
+1082591,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,207,4,10.35,9,17,59,92.0,56.0,1,1,0,0
+1082595,2017,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,157,8,7.85,7,14,41,80.0,36.0,0,0,0,0
+1082597,2017,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,178,7,8.9,6,14,59,58.0,61.0,0,0,0,0
+1082598,2017,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,148,4,7.4,11,6,23,48.0,77.0,0,0,0,0
+1082600,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,158,8,7.9,3,18,34,84.0,40.0,0,0,0,0
+1082601,2017,Analytical IPL,Pre-Impact Era,Punjab Kings,170,9,8.5,6,18,57,77.0,36.0,0,0,0,0
+1082602,2017,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,142,5,7.1,4,7,41,69.0,32.0,0,0,0,0
+1082604,2017,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,172,6,8.6,7,13,40,84.0,48.0,0,0,0,0
+1082605,2017,Analytical IPL,Pre-Impact Era,Delhi Capitals,188,6,9.4,5,23,49,71.0,68.0,1,0,0,0
+1082608,2017,Analytical IPL,Pre-Impact Era,Delhi Capitals,168,7,8.4,4,19,53,57.0,58.0,0,0,0,0
+1082609,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,159,6,7.95,4,11,29,79.0,51.0,0,0,0,0
+1082611,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,191,4,9.55,7,15,39,96.0,56.0,1,0,0,0
+1082612,2017,Analytical IPL,Pre-Impact Era,Punjab Kings,198,4,9.9,9,17,46,93.0,59.0,1,0,0,0
+1082614,2017,Analytical IPL,Pre-Impact Era,Mumbai Indians,142,8,7.1,4,11,48,54.0,40.0,0,0,0,0
+1082617,2017,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,131,10,6.72,2,14,65,42.0,24.0,0,0,0,0
+1082622,2017,Analytical IPL,Pre-Impact Era,Delhi Capitals,160,6,8.0,4,14,53,78.0,29.0,0,0,0,0
+1082623,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,207,3,10.35,7,19,60,95.0,52.0,1,1,0,0
+1082626,2017,Analytical IPL,Pre-Impact Era,Delhi Capitals,67,10,3.9,2,3,25,35.0,7.0,0,0,0,0
+1082627,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,209,3,10.45,9,17,79,75.0,55.0,1,1,0,0
+1082628,2017,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,162,8,8.1,8,10,52,63.0,47.0,0,0,0,0
+1082630,2017,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,185,3,9.25,4,22,66,48.0,71.0,1,0,0,0
+1082633,2017,Analytical IPL,Pre-Impact Era,Punjab Kings,138,7,6.9,3,11,35,49.0,54.0,0,0,0,0
+1082635,2017,Analytical IPL,Pre-Impact Era,Mumbai Indians,212,3,10.6,11,15,60,88.0,64.0,1,1,0,0
+1082636,2017,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,158,6,7.9,6,11,40,65.0,53.0,0,0,0,0
+1082638,2017,Analytical IPL,Pre-Impact Era,Mumbai Indians,138,7,6.9,3,10,36,63.0,39.0,0,0,0,0
+1082639,2017,Analytical IPL,Pre-Impact Era,Punjab Kings,167,6,8.35,5,13,41,74.0,52.0,0,0,0,0
+1082641,2017,Analytical IPL,Pre-Impact Era,Punjab Kings,230,3,11.5,12,18,71,102.0,57.0,1,1,1,0
+1082644,2017,Analytical IPL,Pre-Impact Era,Mumbai Indians,173,5,8.65,5,19,51,67.0,55.0,0,0,0,0
+1082646,2017,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,161,6,8.05,7,11,37,70.0,54.0,0,0,0,0
+1082649,2017,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,107,10,5.68,3,8,25,63.0,19.0,0,0,0,0
+1136561,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,165,4,8.25,5,18,39,78.0,48.0,0,0,0,0
+1136562,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,166,7,8.3,5,11,45,78.0,43.0,0,0,0,0
+1136563,2018,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,176,7,8.8,10,14,52,80.0,44.0,0,0,0,0
+1136564,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,125,9,6.25,0,12,48,49.0,28.0,0,0,0,0
+1136565,2018,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,202,6,10.1,17,11,64,59.0,79.0,1,1,0,0
+1136567,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,147,8,7.35,6,15,54,57.0,36.0,0,0,0,0
+1136568,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,155,10,8.02,6,12,50,72.0,33.0,0,0,0,0
+1136569,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,194,7,9.7,7,19,84,74.0,36.0,1,0,0,0
+1136570,2018,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,138,8,6.9,4,12,49,57.0,32.0,0,0,0,0
+1136571,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,217,4,10.85,14,14,52,77.0,88.0,1,1,0,0
+1136572,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,197,7,9.85,9,19,75,79.0,43.0,1,0,0,0
+1136573,2018,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,200,9,10.0,15,14,50,95.0,55.0,1,1,0,0
+1136574,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,213,6,10.65,13,18,60,83.0,70.0,1,1,0,0
+1136575,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,160,8,8.0,4,15,48,64.0,48.0,0,0,0,0
+1136576,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,193,3,9.65,14,10,49,94.0,50.0,1,0,0,0
+1136577,2018,Analytical IPL,Pre-Impact Era,Chennai Super Kings,204,5,10.2,6,25,69,92.0,43.0,1,1,0,0
+1136579,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,174,5,8.7,10,13,28,75.0,71.0,0,0,0,0
+1136580,2018,Analytical IPL,Pre-Impact Era,Chennai Super Kings,182,3,9.1,8,18,27,93.0,62.0,1,0,0,0
+1136581,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,167,7,8.35,7,13,43,92.0,32.0,0,0,0,0
+1136582,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,143,8,7.15,2,12,51,49.0,43.0,0,0,0,0
+1136583,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,118,10,6.32,1,13,51,55.0,12.0,0,0,0,0
+1136584,2018,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,205,8,10.25,16,9,52,90.0,63.0,1,1,0,0
+1136585,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,132,6,6.6,2,11,37,60.0,35.0,0,0,0,0
+1136586,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,219,4,10.95,16,15,57,83.0,79.0,1,1,0,0
+1136587,2018,Analytical IPL,Pre-Impact Era,Chennai Super Kings,169,5,8.45,9,12,51,66.0,52.0,0,0,0,0
+1136588,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,151,7,7.55,2,15,39,81.0,31.0,0,0,0,0
+1136589,2018,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,175,4,8.75,9,12,40,69.0,66.0,0,0,0,0
+1136590,2018,Analytical IPL,Pre-Impact Era,Chennai Super Kings,211,4,10.55,14,14,56,81.0,74.0,1,1,0,0
+1136591,2018,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,167,7,8.35,11,10,43,80.0,44.0,0,0,0,0
+1136593,2018,Analytical IPL,Pre-Impact Era,Chennai Super Kings,177,5,8.85,7,17,57,64.0,56.0,0,0,0,0
+1136594,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,174,6,8.7,11,10,49,74.0,51.0,0,0,0,0
+1136595,2018,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,127,9,6.35,3,11,47,42.0,38.0,0,0,0,0
+1136596,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,163,5,8.15,6,11,60,65.0,38.0,0,0,0,0
+1136597,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,181,4,9.05,7,18,56,76.0,49.0,1,0,0,0
+1136598,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,152,9,7.6,1,16,45,65.0,42.0,0,0,0,0
+1136599,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,146,10,7.3,3,14,38,67.0,41.0,0,0,0,0
+1136600,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,158,8,7.9,4,13,63,57.0,38.0,0,0,0,0
+1136601,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,210,6,10.5,14,16,47,98.0,65.0,1,1,0,0
+1136602,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,187,5,9.35,9,19,38,73.0,76.0,1,0,0,0
+1136603,2018,Analytical IPL,Pre-Impact Era,Chennai Super Kings,176,4,8.8,4,14,55,72.0,49.0,0,0,0,0
+1136604,2018,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,245,6,12.25,15,24,59,110.0,76.0,1,1,1,0
+1136605,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,181,4,9.05,9,14,44,76.0,61.0,1,0,0,0
+1136606,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,179,4,8.95,6,17,29,101.0,49.0,0,0,0,0
+1136607,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,168,6,8.4,7,15,51,72.0,45.0,0,0,0,0
+1136608,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,88,10,5.8,5,5,47,40.0,1.0,0,0,0,0
+1136609,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,142,10,7.47,4,16,68,50.0,24.0,0,0,0,0
+1136610,2018,Analytical IPL,Pre-Impact Era,Mumbai Indians,186,8,9.3,11,12,60,91.0,35.0,1,0,0,0
+1136611,2018,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,218,6,10.9,12,20,44,105.0,69.0,1,1,0,0
+1136612,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,162,5,8.1,9,10,39,63.0,60.0,0,0,0,0
+1136613,2018,Analytical IPL,Pre-Impact Era,Rajasthan Royals,164,5,8.2,6,11,45,68.0,51.0,0,0,0,0
+1136614,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,172,9,8.6,6,14,60,81.0,31.0,0,0,0,0
+1136615,2018,Analytical IPL,Pre-Impact Era,Delhi Capitals,174,4,8.7,7,13,46,74.0,54.0,0,0,0,0
+1136616,2018,Analytical IPL,Pre-Impact Era,Punjab Kings,153,10,7.78,8,9,29,73.0,51.0,0,0,0,0
+1136617,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,139,7,6.95,4,12,47,41.0,51.0,0,0,0,0
+1136618,2018,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,169,7,8.45,8,13,46,68.0,55.0,0,0,0,0
+1136619,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,174,7,8.7,7,16,45,68.0,61.0,0,0,0,0
+1136620,2018,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,178,6,8.9,9,13,42,84.0,52.0,0,0,0,0
+1175356,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,70,10,4.08,1,3,33,33.0,4.0,0,0,0,0
+1175357,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,181,3,9.05,6,15,54,80.0,47.0,1,0,0,0
+1175358,2019,Intent Revolution,Pre-Impact Era,Delhi Capitals,213,6,10.65,11,22,45,86.0,82.0,1,1,0,0
+1175359,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,184,4,9.2,7,17,32,93.0,59.0,1,0,0,0
+1175360,2019,Intent Revolution,Pre-Impact Era,Delhi Capitals,147,6,7.35,2,16,43,75.0,29.0,0,0,0,0
+1175361,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,218,4,10.9,17,14,53,94.0,71.0,1,1,0,0
+1175362,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,187,8,9.35,9,17,52,87.0,48.0,1,0,0,0
+1175363,2019,Intent Revolution,Pre-Impact Era,Rajasthan Royals,198,2,9.9,7,18,35,87.0,76.0,1,0,0,0
+1175364,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,176,7,8.8,3,20,62,69.0,45.0,0,0,0,0
+1175365,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,185,8,9.25,9,17,36,82.0,67.0,1,0,0,0
+1175366,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,231,2,11.55,13,17,59,105.0,67.0,1,1,1,0
+1175367,2019,Intent Revolution,Pre-Impact Era,Chennai Super Kings,175,5,8.75,8,14,29,70.0,76.0,0,0,0,0
+1175368,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,166,9,8.3,5,17,54,75.0,37.0,0,0,0,0
+1175369,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,158,4,7.9,3,18,48,59.0,51.0,0,0,0,0
+1175370,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,170,5,8.5,7,16,40,53.0,77.0,0,0,0,0
+1175371,2019,Intent Revolution,Pre-Impact Era,Delhi Capitals,129,8,6.45,4,9,36,49.0,44.0,0,0,0,0
+1175372,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,205,3,10.25,7,20,53,89.0,63.0,1,1,0,0
+1178393,2019,Intent Revolution,Pre-Impact Era,Chennai Super Kings,160,3,8.0,7,11,54,54.0,52.0,0,0,0,0
+1178394,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,136,7,6.8,7,8,30,45.0,61.0,0,0,0,0
+1178395,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,149,8,7.45,7,8,40,68.0,41.0,0,0,0,0
+1178396,2019,Intent Revolution,Pre-Impact Era,Rajasthan Royals,139,3,6.95,2,13,28,75.0,36.0,0,0,0,0
+1178397,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,150,4,7.5,2,12,27,65.0,58.0,0,0,0,0
+1178398,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,108,9,5.4,4,10,29,46.0,33.0,0,0,0,0
+1178399,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,197,4,9.85,13,13,50,81.0,66.0,1,0,0,0
+1178400,2019,Intent Revolution,Pre-Impact Era,Rajasthan Royals,151,7,7.55,2,16,54,49.0,48.0,0,0,0,0
+1178401,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,178,7,8.9,8,16,41,81.0,56.0,0,0,0,0
+1178402,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,187,5,9.35,9,14,57,69.0,61.0,1,0,0,0
+1178403,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,173,4,8.65,8,15,60,62.0,51.0,0,0,0,0
+1178404,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,161,8,8.05,7,13,49,84.0,28.0,0,0,0,0
+1178405,2019,Intent Revolution,Pre-Impact Era,Delhi Capitals,155,7,7.75,4,14,51,70.0,34.0,0,0,0,0
+1178406,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,171,7,8.55,10,12,45,74.0,52.0,0,0,0,0
+1178407,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,182,6,9.1,11,9,39,97.0,46.0,1,0,0,0
+1178408,2019,Intent Revolution,Pre-Impact Era,Chennai Super Kings,132,5,6.6,3,11,41,61.0,30.0,0,0,0,0
+1178409,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,168,5,8.4,6,14,57,47.0,64.0,0,0,0,0
+1178410,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,213,4,10.65,12,18,42,80.0,91.0,1,1,0,0
+1178411,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,161,5,8.05,6,11,46,66.0,49.0,0,0,0,0
+1178412,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,163,7,8.15,8,13,50,68.0,45.0,0,0,0,0
+1178413,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,159,8,7.95,8,11,61,55.0,43.0,0,0,0,0
+1178414,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,161,7,8.05,7,13,49,69.0,43.0,0,0,0,0
+1178415,2019,Intent Revolution,Pre-Impact Era,Rajasthan Royals,191,6,9.55,3,23,52,98.0,41.0,1,0,0,0
+1178416,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,175,3,8.75,6,12,54,80.0,41.0,0,0,0,0
+1178417,2019,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,202,4,10.1,12,15,70,52.0,80.0,1,1,0,0
+1178418,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,175,6,8.75,11,14,32,68.0,75.0,0,0,0,0
+1178419,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,155,4,7.75,6,13,45,60.0,50.0,0,0,0,0
+1178420,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,160,8,8.0,1,12,51,70.0,39.0,0,0,0,0
+1178421,2019,Intent Revolution,Pre-Impact Era,Delhi Capitals,187,5,9.35,9,17,59,68.0,60.0,1,0,0,0
+1178422,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,232,2,11.6,15,21,50,107.0,75.0,1,1,1,0
+1178423,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,212,6,10.6,7,15,77,82.0,53.0,1,1,0,0
+1178425,2019,Intent Revolution,Pre-Impact Era,Chennai Super Kings,179,4,8.95,8,17,27,75.0,77.0,0,0,0,0
+1178426,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,162,5,8.1,6,15,44,69.0,49.0,0,0,0,0
+1178427,2019,Intent Revolution,Pre-Impact Era,Punjab Kings,183,6,9.15,8,15,41,84.0,58.0,1,0,0,0
+1178428,2019,Intent Revolution,Pre-Impact Era,Rajasthan Royals,115,9,5.75,3,8,30,40.0,45.0,0,0,0,0
+1178429,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,175,7,8.75,9,14,52,70.0,53.0,0,0,0,0
+1178430,2019,Intent Revolution,Pre-Impact Era,Chennai Super Kings,170,5,8.5,6,16,42,82.0,46.0,0,0,0,0
+1178431,2019,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,133,7,6.65,10,3,49,50.0,34.0,0,0,0,0
+1181764,2019,Intent Revolution,Pre-Impact Era,Chennai Super Kings,131,4,6.55,4,10,32,59.0,40.0,0,0,0,0
+1181766,2019,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,162,8,8.1,7,12,54,50.0,58.0,0,0,0,0
+1181767,2019,Intent Revolution,Pre-Impact Era,Delhi Capitals,147,9,7.35,4,13,41,52.0,54.0,0,0,0,0
+1181768,2019,Intent Revolution,Pre-Impact Era,Mumbai Indians,149,8,7.45,9,9,45,57.0,47.0,0,0,0,0
+1216492,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,162,9,8.1,4,15,51,75.0,36.0,0,0,0,0
+1216493,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,157,8,7.85,6,13,23,70.0,64.0,0,0,0,0
+1216494,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,84,8,4.2,2,6,17,35.0,32.0,0,0,0,0
+1216495,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,149,8,7.45,8,10,48,50.0,51.0,0,0,0,0
+1216496,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,216,7,10.8,17,9,54,100.0,62.0,1,1,0,0
+1216497,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,194,6,9.7,6,24,36,106.0,52.0,1,0,0,0
+1216498,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,126,7,6.3,2,7,47,41.0,38.0,0,0,0,0
+1216499,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,164,6,8.2,3,21,54,75.0,35.0,0,0,0,0
+1216500,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,184,8,9.2,11,11,51,71.0,62.0,1,0,0,0
+1216501,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,167,10,8.35,5,14,52,76.0,39.0,0,0,0,0
+1216502,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,120,7,6.0,1,9,30,63.0,27.0,0,0,0,0
+1216503,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,191,4,9.55,10,17,41,61.0,89.0,1,0,0,0
+1216504,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,174,6,8.7,8,12,42,78.0,54.0,0,0,0,0
+1216505,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,152,7,7.6,4,12,40,63.0,49.0,0,0,0,0
+1216506,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,153,6,7.65,5,12,53,42.0,58.0,0,0,0,0
+1216507,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,158,4,7.9,9,6,26,70.0,62.0,0,0,0,0
+1216508,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,195,5,9.75,9,13,59,88.0,48.0,1,0,0,0
+1216509,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,179,4,8.95,10,13,39,73.0,67.0,0,0,0,0
+1216510,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,206,3,10.3,7,21,50,76.0,80.0,1,1,0,0
+1216511,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,193,4,9.65,8,18,57,68.0,68.0,1,0,0,0
+1216512,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,163,5,8.15,5,16,48,57.0,58.0,0,0,0,0
+1216513,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,178,4,8.9,6,14,46,84.0,48.0,0,0,0,0
+1216514,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,154,6,7.7,8,9,38,61.0,55.0,0,0,0,0
+1216515,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,228,4,11.4,14,18,57,94.0,77.0,1,1,1,0
+1216516,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,164,5,8.2,2,19,42,58.0,64.0,0,0,0,0
+1216517,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,176,6,8.8,9,15,43,71.0,62.0,0,0,0,0
+1216518,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,154,6,7.7,4,12,47,58.0,49.0,0,0,0,0
+1216519,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,196,4,9.8,7,18,63,71.0,62.0,1,0,0,0
+1216520,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,149,9,7.45,8,12,54,60.0,35.0,0,0,0,0
+1216521,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,114,9,5.7,3,9,24,47.0,43.0,0,0,0,0
+1216522,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,177,6,8.85,5,17,52,67.0,58.0,0,0,0,0
+1216523,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,164,6,8.2,3,17,25,76.0,63.0,0,0,0,0
+1216524,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,219,2,10.95,5,25,77,98.0,44.0,1,1,0,0
+1216525,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,169,4,8.45,7,8,36,59.0,74.0,0,0,0,0
+1216526,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,148,5,7.4,5,13,33,62.0,53.0,0,0,0,0
+1216527,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,223,2,11.15,11,20,60,112.0,51.0,1,1,1,0
+1216528,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,167,6,8.35,9,12,44,72.0,51.0,0,0,0,0
+1216529,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,162,4,8.1,1,17,46,65.0,51.0,0,0,0,0
+1216530,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,191,7,9.55,12,16,55,77.0,59.0,1,0,0,0
+1216531,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,171,6,8.55,8,8,57,65.0,49.0,0,0,0,0
+1216532,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,162,4,8.1,4,11,38,79.0,45.0,0,0,0,0
+1216533,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,125,5,6.25,1,12,43,46.0,36.0,0,0,0,0
+1216534,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,163,5,8.15,4,13,53,63.0,47.0,0,0,0,0
+1216535,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,110,9,5.5,3,7,22,56.0,32.0,0,0,0,0
+1216536,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,172,5,8.6,5,20,48,58.0,66.0,0,0,0,0
+1216537,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,185,4,9.25,13,10,53,70.0,62.0,1,0,0,0
+1216538,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,208,5,10.4,14,15,48,99.0,61.0,1,1,0,0
+1216539,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,175,3,8.75,2,20,36,88.0,51.0,0,0,0,0
+1216540,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,194,2,9.7,8,14,47,64.0,83.0,1,0,0,0
+1216541,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,195,5,9.75,12,14,59,57.0,79.0,1,0,0,0
+1216542,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,201,6,10.05,9,15,58,102.0,41.0,1,1,0,0
+1216543,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,161,7,8.05,5,11,47,82.0,32.0,0,0,0,0
+1216544,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,145,6,7.25,2,11,46,55.0,44.0,0,0,0,0
+1216545,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,142,4,7.1,4,8,40,59.0,43.0,0,0,0,0
+1216546,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,164,5,8.2,5,14,53,64.0,47.0,0,0,0,0
+1216547,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,201,3,10.05,10,17,59,64.0,78.0,1,1,0,0
+1237177,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,200,5,10.0,12,15,63,59.0,78.0,1,1,0,0
+1237178,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,131,7,6.55,1,10,32,61.0,38.0,0,0,0,0
+1237180,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,189,3,9.45,5,16,65,74.0,50.0,1,0,0,0
+1237181,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,156,7,7.8,4,15,41,77.0,38.0,0,0,0,0
+1254058,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,159,9,7.95,6,15,41,87.0,31.0,0,0,0,0
+1254059,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,188,7,9.4,10,16,33,103.0,52.0,1,0,0,0
+1254060,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,187,6,9.35,8,18,50,95.0,42.0,1,0,0,0
+1254061,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,221,6,11.05,13,18,46,115.0,60.0,1,1,1,0
+1254062,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,152,10,7.6,3,16,42,72.0,38.0,0,0,0,0
+1254063,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,149,8,7.45,4,14,47,56.0,46.0,0,0,0,0
+1254064,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,147,8,7.35,0,20,36,66.0,45.0,0,0,0,0
+1254065,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,106,8,5.3,2,10,26,47.0,33.0,0,0,0,0
+1254066,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,150,5,7.5,6,10,53,48.0,49.0,0,0,0,0
+1254067,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,204,4,10.2,7,22,45,89.0,70.0,1,1,0,0
+1254068,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,195,4,9.75,10,17,59,81.0,55.0,1,0,0,0
+1254069,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,188,9,9.4,10,12,46,81.0,61.0,1,0,0,0
+1254070,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,137,9,6.85,4,10,55,46.0,36.0,0,0,0,0
+1254071,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,120,10,6.1,2,7,32,62.0,26.0,0,0,0,0
+1254072,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,220,3,11.0,12,19,54,90.0,76.0,1,1,1,0
+1254073,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,177,9,8.85,7,18,32,96.0,49.0,0,0,0,0
+1254074,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,131,6,6.55,4,8,21,76.0,34.0,0,0,0,0
+1254075,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,133,9,6.65,5,9,25,68.0,40.0,0,0,0,0
+1254076,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,191,4,9.55,11,15,51,66.0,74.0,1,0,0,0
+1254077,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,159,4,7.95,3,17,51,65.0,43.0,0,0,0,0
+1254078,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,123,9,6.15,8,5,37,45.0,41.0,0,0,0,0
+1254079,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,171,5,8.55,9,9,36,79.0,56.0,0,0,0,0
+1254080,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,171,3,8.55,5,14,39,74.0,58.0,0,0,0,0
+1254081,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,171,4,8.55,7,14,47,79.0,45.0,0,0,0,0
+1254082,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,154,6,7.7,7,10,45,50.0,59.0,0,0,0,0
+1254083,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,179,5,8.95,9,15,49,70.0,60.0,0,0,0,0
+1254084,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,218,4,10.9,16,14,49,87.0,82.0,1,1,0,0
+1254085,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,220,3,11.0,12,17,42,104.0,74.0,1,1,1,0
+1254086,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,166,6,8.3,7,11,39,63.0,64.0,0,0,0,0
+1254087,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,92,10,4.84,0,8,41,34.0,17.0,0,0,0,0
+1254088,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,235,9,11.75,8,30,83,94.0,58.0,1,1,1,0
+1254089,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,189,4,9.45,8,16,44,72.0,73.0,1,0,0,0
+1254090,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,164,7,8.2,10,10,55,54.0,55.0,0,0,0,0
+1254091,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,134,7,6.7,4,7,41,56.0,37.0,0,0,0,0
+1254092,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,127,9,6.35,0,14,39,50.0,38.0,0,0,0,0
+1254093,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,90,9,4.5,2,7,41,30.0,19.0,0,0,0,0
+1254094,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,134,6,6.7,2,13,30,52.0,52.0,0,0,0,0
+1254095,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,141,7,7.05,2,14,50,57.0,34.0,0,0,0,0
+1254096,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,155,6,7.75,6,11,56,50.0,49.0,0,0,0,0
+1254097,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,154,6,7.7,3,10,36,68.0,50.0,0,0,0,0
+1254098,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,171,6,8.55,4,17,50,68.0,53.0,0,0,0,0
+1254099,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,135,6,6.75,1,11,38,67.0,30.0,0,0,0,0
+1254100,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,164,5,8.2,5,14,49,64.0,51.0,0,0,0,0
+1254101,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,164,5,8.2,6,12,55,73.0,36.0,0,0,0,0
+1254102,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,165,7,8.25,4,15,48,73.0,44.0,0,0,0,0
+1254103,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,149,9,7.45,7,10,56,64.0,29.0,0,0,0,0
+1254104,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,156,7,7.8,7,11,24,63.0,69.0,0,0,0,0
+1254105,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,134,9,6.7,4,9,32,58.0,44.0,0,0,0,0
+1254106,2021,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,171,4,8.55,7,12,34,93.0,44.0,0,0,0,0
+1254107,2021,Intent Revolution,Pre-Impact Era,Punjab Kings,125,7,6.25,2,8,29,64.0,32.0,0,0,0,0
+1254108,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,165,6,8.25,9,12,48,71.0,46.0,0,0,0,0
+1254109,2021,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,115,8,5.75,4,8,35,44.0,36.0,0,0,0,0
+1254110,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,136,5,6.8,2,10,48,45.0,43.0,0,0,0,0
+1254111,2021,Intent Revolution,Pre-Impact Era,Rajasthan Royals,185,10,9.25,8,18,57,83.0,45.0,1,0,0,0
+1254112,2021,Intent Revolution,Pre-Impact Era,Mumbai Indians,129,8,6.45,5,9,35,52.0,42.0,0,0,0,0
+1254113,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,156,6,7.8,6,11,55,63.0,38.0,0,0,0,0
+1254114,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,172,5,8.6,6,15,51,63.0,58.0,0,0,0,0
+1254115,2021,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,138,7,6.9,0,12,53,55.0,30.0,0,0,0,0
+1254116,2021,Intent Revolution,Pre-Impact Era,Delhi Capitals,135,5,6.75,6,6,38,52.0,45.0,0,0,0,0
+1254117,2021,Intent Revolution,Pre-Impact Era,Chennai Super Kings,192,3,9.6,10,12,50,81.0,61.0,1,0,0,0
+1304047,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,131,5,6.55,5,10,35,38.0,58.0,0,0,0,0
+1304048,2022,Intent Revolution,Pre-Impact Era,Mumbai Indians,177,5,8.85,6,18,53,65.0,59.0,0,0,0,0
+1304049,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,205,2,10.25,13,9,41,101.0,63.0,1,1,0,0
+1304050,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,158,6,7.9,5,17,32,77.0,49.0,0,0,0,0
+1304051,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,210,6,10.5,14,16,58,90.0,62.0,1,1,0,0
+1304052,2022,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,128,10,6.8,7,11,44,57.0,27.0,0,0,0,0
+1304053,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,210,7,10.5,8,24,73,74.0,63.0,1,1,0,0
+1304054,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,137,10,7.47,8,11,62,40.0,35.0,0,0,0,0
+1304055,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,193,8,9.65,11,17,48,90.0,55.0,1,0,0,0
+1304056,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,171,6,8.55,5,14,44,76.0,51.0,0,0,0,0
+1304057,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,180,8,9.0,11,12,72,75.0,33.0,1,0,0,0
+1304058,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,169,7,8.45,6,14,32,82.0,55.0,0,0,0,0
+1304059,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,169,3,8.45,11,6,35,68.0,66.0,0,0,0,0
+1304060,2022,Intent Revolution,Pre-Impact Era,Mumbai Indians,161,4,8.05,9,11,35,50.0,76.0,0,0,0,0
+1304061,2022,Intent Revolution,Pre-Impact Era,Delhi Capitals,149,3,7.45,4,15,52,47.0,50.0,0,0,0,0
+1304062,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,189,9,9.45,9,18,43,109.0,37.0,1,0,0,0
+1304063,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,154,7,7.7,3,14,41,67.0,46.0,0,0,0,0
+1304064,2022,Intent Revolution,Pre-Impact Era,Mumbai Indians,151,6,7.55,7,14,49,43.0,59.0,0,0,0,0
+1304065,2022,Intent Revolution,Pre-Impact Era,Delhi Capitals,215,5,10.75,11,18,68,93.0,54.0,1,1,0,0
+1304066,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,165,6,8.25,10,10,44,48.0,73.0,0,0,0,0
+1304067,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,162,7,8.1,2,16,51,67.0,44.0,0,0,0,0
+1304068,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,216,4,10.8,17,12,35,98.0,83.0,1,1,0,0
+1304069,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,198,5,9.9,9,14,65,67.0,66.0,1,0,0,0
+1304070,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,192,4,9.6,7,22,42,88.0,62.0,1,0,0,0
+1304071,2022,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,175,8,8.75,9,15,38,82.0,55.0,0,0,0,0
+1304072,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,199,4,9.95,8,20,57,93.0,49.0,1,0,0,0
+1304073,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,189,5,9.45,8,19,40,75.0,74.0,1,0,0,0
+1304074,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,151,10,7.55,7,13,48,74.0,29.0,0,0,0,0
+1304075,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,169,5,8.45,9,11,39,86.0,44.0,0,0,0,0
+1304076,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,217,5,10.85,10,19,60,103.0,54.0,1,1,0,0
+1304077,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,181,6,9.05,5,16,47,83.0,51.0,1,0,0,0
+1304078,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,115,10,5.75,1,15,47,49.0,19.0,0,0,0,0
+1304079,2022,Intent Revolution,Pre-Impact Era,Mumbai Indians,155,7,7.75,5,12,42,58.0,55.0,0,0,0,0
+1304080,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,222,2,11.1,14,21,44,111.0,67.0,1,1,1,0
+1304081,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,156,9,7.8,5,10,47,80.0,29.0,0,0,0,0
+1304082,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,68,10,4.21,0,6,31,34.0,3.0,0,0,0,0
+1304083,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,168,6,8.4,7,13,32,84.0,52.0,0,0,0,0
+1304084,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,187,4,9.35,6,15,37,86.0,64.0,1,0,0,0
+1304085,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,144,8,7.2,8,9,43,57.0,44.0,0,0,0,0
+1304086,2022,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,195,6,9.75,11,12,53,87.0,55.0,1,0,0,0
+1304087,2022,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,146,9,7.3,4,10,29,60.0,57.0,0,0,0,0
+1304088,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,153,8,7.65,8,8,39,70.0,44.0,0,0,0,0
+1304089,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,170,6,8.5,6,16,43,74.0,53.0,0,0,0,0
+1304090,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,158,6,7.9,7,12,40,62.0,56.0,0,0,0,0
+1304091,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,195,3,9.75,8,14,57,88.0,50.0,1,0,0,0
+1304092,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,202,2,10.1,10,15,40,113.0,49.0,1,1,0,0
+1304093,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,152,5,7.6,5,13,38,67.0,47.0,0,0,0,0
+1304094,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,143,8,7.15,2,11,42,56.0,45.0,0,0,0,0
+1304095,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,173,8,8.65,7,12,57,66.0,50.0,0,0,0,0
+1304096,2022,Intent Revolution,Pre-Impact Era,Delhi Capitals,207,3,10.35,12,18,50,87.0,70.0,1,1,0,0
+1304097,2022,Intent Revolution,Pre-Impact Era,Mumbai Indians,177,6,8.85,8,14,63,57.0,57.0,0,0,0,0
+1304098,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,189,5,9.45,7,20,48,74.0,67.0,1,0,0,0
+1304099,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,176,7,8.8,10,11,66,57.0,53.0,0,0,0,0
+1304100,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,192,3,9.6,10,16,47,78.0,67.0,1,0,0,0
+1304101,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,208,6,10.4,10,18,57,91.0,60.0,1,1,0,0
+1304102,2022,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,165,9,8.25,10,12,64,76.0,25.0,0,0,0,0
+1304103,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,144,4,7.2,1,15,35,57.0,52.0,0,0,0,0
+1304104,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,160,6,8.0,6,14,43,73.0,44.0,0,0,0,0
+1304105,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,97,10,6.06,3,9,32,55.0,10.0,0,0,0,0
+1304106,2022,Intent Revolution,Pre-Impact Era,Punjab Kings,209,9,10.45,14,16,83,69.0,57.0,1,1,0,0
+1304107,2022,Intent Revolution,Pre-Impact Era,Kolkata Knight Riders,177,6,8.85,11,10,55,64.0,58.0,0,0,0,0
+1304108,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,133,5,6.65,4,7,47,62.0,24.0,0,0,0,0
+1304109,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,178,6,8.9,4,22,51,79.0,48.0,0,0,0,0
+1304110,2022,Intent Revolution,Pre-Impact Era,Delhi Capitals,159,7,7.95,6,12,59,57.0,43.0,0,0,0,0
+1304111,2022,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,193,6,9.65,8,17,57,91.0,45.0,1,0,0,0
+1304112,2022,Intent Revolution,Pre-Impact Era,Lucknow Super Giants,210,0,10.5,14,13,44,78.0,88.0,1,1,0,0
+1304113,2022,Intent Revolution,Pre-Impact Era,Gujarat Titans,168,5,8.4,10,11,38,80.0,50.0,0,0,0,0
+1304114,2022,Intent Revolution,Pre-Impact Era,Chennai Super Kings,150,6,7.5,5,15,75,42.0,33.0,0,0,0,0
+1304115,2022,Intent Revolution,Pre-Impact Era,Delhi Capitals,159,7,7.95,9,8,37,69.0,53.0,0,0,0,0
+1304116,2022,Intent Revolution,Pre-Impact Era,Sunrisers Hyderabad,157,8,7.85,6,13,43,53.0,61.0,0,0,0,0
+1312197,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,188,6,9.4,7,19,55,69.0,64.0,1,0,0,0
+1312198,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,207,4,10.35,9,21,52,71.0,84.0,1,1,0,0
+1312199,2022,Intent Revolution,Pre-Impact Era,Royal Challengers Bengaluru,157,8,7.85,7,9,46,77.0,34.0,0,0,0,0
+1312200,2022,Intent Revolution,Pre-Impact Era,Rajasthan Royals,130,9,6.5,4,11,44,50.0,36.0,0,0,0,0
+1359475,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,178,7,8.9,13,10,51,82.0,45.0,0,0,0,0
+1359477,2023,Hyper Aggression,Impact Player Era,Lucknow Super Giants,193,6,9.65,16,5,30,97.0,66.0,1,0,0,0
+1359478,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,203,5,10.15,8,21,85,75.0,43.0,1,1,0,0
+1359479,2023,Hyper Aggression,Impact Player Era,Mumbai Indians,171,7,8.55,7,15,29,73.0,69.0,0,0,0,0
+1359480,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,217,7,10.85,13,15,79,85.0,53.0,1,1,0,0
+1359481,2023,Hyper Aggression,Impact Player Era,Delhi Capitals,162,8,8.1,6,14,52,69.0,41.0,0,0,0,0
+1359482,2023,Hyper Aggression,Impact Player Era,Punjab Kings,197,5,9.85,7,19,63,89.0,45.0,1,0,0,0
+1359483,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,204,7,10.2,9,18,47,93.0,64.0,1,1,0,0
+1359484,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,121,8,6.05,3,10,43,40.0,38.0,0,0,0,0
+1359485,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,199,4,9.95,7,23,68,62.0,69.0,1,0,0,0
+1359486,2023,Hyper Aggression,Impact Player Era,Mumbai Indians,157,8,7.85,4,15,61,48.0,48.0,0,0,0,0
+1359487,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,204,4,10.2,7,18,54,78.0,72.0,1,1,0,0
+1359488,2023,Hyper Aggression,Impact Player Era,Punjab Kings,143,9,7.15,6,17,41,47.0,55.0,0,0,0,0
+1359489,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,212,2,10.6,15,12,56,81.0,75.0,1,1,0,0
+1359490,2023,Hyper Aggression,Impact Player Era,Delhi Capitals,172,10,8.74,5,20,51,72.0,49.0,0,0,0,0
+1359491,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,175,8,8.75,7,11,57,78.0,40.0,0,0,0,0
+1359492,2023,Hyper Aggression,Impact Player Era,Punjab Kings,153,8,7.65,5,16,52,47.0,54.0,0,0,0,0
+1359493,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,228,4,11.4,11,21,65,92.0,71.0,1,1,1,0
+1359494,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,174,6,8.7,8,13,47,87.0,40.0,0,0,0,0
+1359495,2023,Hyper Aggression,Impact Player Era,Lucknow Super Giants,159,8,7.95,6,11,49,62.0,48.0,0,0,0,0
+1359496,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,185,6,9.25,10,12,57,83.0,45.0,1,0,0,0
+1359497,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,177,7,8.85,7,13,42,77.0,58.0,0,0,0,0
+1359498,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,226,6,11.3,17,12,53,112.0,61.0,1,1,1,0
+1359499,2023,Hyper Aggression,Impact Player Era,Mumbai Indians,192,5,9.6,9,19,53,77.0,62.0,1,0,0,0
+1359500,2023,Hyper Aggression,Impact Player Era,Lucknow Super Giants,154,7,7.7,5,13,37,72.0,45.0,0,0,0,0
+1359501,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,174,4,8.7,6,12,59,71.0,44.0,0,0,0,0
+1359502,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,127,10,6.35,6,10,35,59.0,33.0,0,0,0,0
+1359503,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,134,7,6.7,2,11,45,57.0,32.0,0,0,0,0
+1359504,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,135,6,6.75,4,9,40,52.0,43.0,0,0,0,0
+1359505,2023,Hyper Aggression,Impact Player Era,Punjab Kings,214,8,10.7,14,16,58,60.0,96.0,1,1,0,0
+1359506,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,189,9,9.45,6,18,62,94.0,33.0,1,0,0,0
+1359507,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,235,4,11.75,18,14,59,101.0,75.0,1,1,1,0
+1359508,2023,Hyper Aggression,Impact Player Era,Delhi Capitals,144,9,7.2,2,15,49,57.0,38.0,0,0,0,0
+1359509,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,207,6,10.35,12,14,50,80.0,77.0,1,1,0,0
+1359510,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,200,5,10.0,12,16,66,65.0,69.0,1,1,0,0
+1359511,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,202,5,10.1,6,21,64,75.0,63.0,1,1,0,0
+1359512,2023,Hyper Aggression,Impact Player Era,Lucknow Super Giants,257,5,12.85,14,27,74,110.0,73.0,1,1,1,1
+1359513,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,179,7,8.95,12,12,61,73.0,45.0,0,0,0,0
+1359514,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,197,6,9.85,9,17,62,73.0,62.0,1,0,0,0
+1359515,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,200,4,10.0,6,23,57,89.0,54.0,1,1,0,0
+1359516,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,212,7,10.6,12,20,65,78.0,69.0,1,1,0,0
+1359517,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,126,9,6.3,2,6,42,50.0,34.0,0,0,0,0
+1359518,2023,Hyper Aggression,Impact Player Era,Delhi Capitals,130,8,6.5,5,9,28,50.0,52.0,0,0,0,0
+1359520,2023,Hyper Aggression,Impact Player Era,Punjab Kings,214,3,10.7,7,20,50,95.0,69.0,1,1,0,0
+1359521,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,171,9,8.55,6,16,49,80.0,42.0,0,0,0,0
+1359522,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,118,10,6.62,3,9,50,50.0,18.0,0,0,0,0
+1359523,2023,Hyper Aggression,Impact Player Era,Mumbai Indians,139,8,6.95,1,15,34,59.0,46.0,0,0,0,0
+1359524,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,181,4,9.05,6,16,51,75.0,55.0,1,0,0,0
+1359525,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,227,2,11.35,14,15,78,98.0,51.0,1,1,1,0
+1359526,2023,Hyper Aggression,Impact Player Era,Rajasthan Royals,214,2,10.7,11,19,61,93.0,60.0,1,1,0,0
+1359527,2023,Hyper Aggression,Impact Player Era,Punjab Kings,179,7,8.95,6,21,58,66.0,55.0,0,0,0,0
+1359528,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,199,6,9.95,8,21,56,96.0,47.0,1,0,0,0
+1359529,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,167,8,8.35,7,10,49,68.0,50.0,0,0,0,0
+1359530,2023,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,149,8,7.45,8,8,37,79.0,33.0,0,0,0,0
+1359531,2023,Hyper Aggression,Impact Player Era,Mumbai Indians,218,5,10.9,12,22,61,90.0,67.0,1,1,0,0
+1359532,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,182,6,9.1,8,18,56,74.0,52.0,1,0,0,0
+1359533,2023,Hyper Aggression,Impact Player Era,Punjab Kings,167,7,8.35,8,13,46,71.0,50.0,0,0,0,0
+1359534,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,171,5,8.55,7,12,42,78.0,51.0,0,0,0,0
+1359535,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,144,6,7.2,5,7,52,40.0,52.0,0,0,0,0
+1359536,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,188,9,9.4,2,22,65,89.0,34.0,1,0,0,0
+1359537,2023,Hyper Aggression,Impact Player Era,Lucknow Super Giants,177,4,8.85,11,6,35,73.0,69.0,0,0,0,0
+1359538,2023,Hyper Aggression,Impact Player Era,Delhi Capitals,213,2,10.65,11,20,61,87.0,65.0,1,1,0,0
+1359539,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,186,5,9.3,8,15,49,84.0,53.0,1,0,0,0
+1359540,2023,Hyper Aggression,Impact Player Era,Punjab Kings,187,5,9.35,9,17,48,69.0,70.0,1,0,0,0
+1359541,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,223,3,11.15,14,17,52,96.0,75.0,1,1,1,0
+1359542,2023,Hyper Aggression,Impact Player Era,Lucknow Super Giants,176,8,8.8,10,12,54,65.0,57.0,0,0,0,0
+1359543,2023,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,200,5,10.0,7,20,53,104.0,43.0,1,1,0,0
+1359544,2023,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,197,5,9.85,3,25,62,74.0,61.0,1,0,0,0
+1370350,2023,Hyper Aggression,Impact Player Era,Chennai Super Kings,172,7,8.6,4,14,49,76.0,47.0,0,0,0,0
+1370351,2023,Hyper Aggression,Impact Player Era,Mumbai Indians,182,8,9.1,8,15,62,69.0,51.0,1,0,0,0
+1370352,2023,Hyper Aggression,Impact Player Era,Gujarat Titans,233,3,11.65,13,18,50,116.0,67.0,1,1,1,0
+1422119,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,173,6,8.65,6,16,42,60.0,71.0,0,0,0,0
+1422120,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,174,9,8.7,9,15,54,70.0,50.0,0,0,0,0
+1422121,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,208,7,10.4,14,13,43,80.0,85.0,1,1,0,0
+1422122,2024,Hyper Aggression,Impact Player Era,Rajasthan Royals,193,4,9.65,11,10,54,89.0,50.0,1,0,0,0
+1422123,2024,Hyper Aggression,Impact Player Era,Gujarat Titans,168,6,8.4,4,14,47,77.0,44.0,0,0,0,0
+1422124,2024,Hyper Aggression,Impact Player Era,Punjab Kings,176,6,8.8,8,15,40,88.0,48.0,0,0,0,0
+1422125,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,206,6,10.3,11,17,69,86.0,51.0,1,1,0,0
+1422126,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,277,3,13.85,18,19,81,121.0,75.0,1,1,1,1
+1422127,2024,Hyper Aggression,Impact Player Era,Rajasthan Royals,185,5,9.25,10,15,31,77.0,77.0,1,0,0,0
+1422128,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,182,6,9.1,11,11,61,73.0,48.0,1,0,0,0
+1422129,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,199,8,9.95,10,15,54,92.0,53.0,1,0,0,0
+1422130,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,162,8,8.1,6,12,56,66.0,40.0,0,0,0,0
+1422131,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,191,5,9.55,9,16,62,72.0,57.0,1,0,0,0
+1422132,2024,Hyper Aggression,Impact Player Era,Mumbai Indians,125,9,6.25,3,10,46,56.0,23.0,0,0,0,0
+1422133,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,181,5,9.05,14,10,54,77.0,50.0,1,0,0,0
+1422134,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,272,7,13.6,18,22,88,107.0,77.0,1,1,1,1
+1422135,2024,Hyper Aggression,Impact Player Era,Gujarat Titans,199,4,9.95,5,21,52,82.0,65.0,1,0,0,0
+1422136,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,165,5,8.25,6,14,48,79.0,38.0,0,0,0,0
+1422137,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,183,3,9.15,7,14,53,76.0,54.0,1,0,0,0
+1422138,2024,Hyper Aggression,Impact Player Era,Mumbai Indians,234,5,11.7,14,19,75,63.0,96.0,1,1,1,0
+1422139,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,163,5,8.15,6,11,47,67.0,49.0,0,0,0,0
+1426260,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,137,9,6.85,4,11,56,43.0,38.0,0,0,0,0
+1426261,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,182,9,9.1,8,18,40,93.0,49.0,1,0,0,0
+1426262,2024,Hyper Aggression,Impact Player Era,Rajasthan Royals,196,3,9.8,8,16,43,91.0,62.0,1,0,0,0
+1426263,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,196,8,9.8,11,15,44,86.0,66.0,1,0,0,0
+1426264,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,167,7,8.35,2,17,57,57.0,53.0,0,0,0,0
+1426265,2024,Hyper Aggression,Impact Player Era,Punjab Kings,147,8,7.35,6,9,38,48.0,61.0,0,0,0,0
+1426266,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,161,7,8.05,7,13,49,64.0,48.0,0,0,0,0
+1426267,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,206,4,10.3,11,19,48,101.0,57.0,1,1,0,0
+1426268,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,287,3,14.35,22,19,76,129.0,82.0,1,1,1,1
+1426269,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,223,6,11.15,9,24,56,105.0,62.0,1,1,1,0
+1426270,2024,Hyper Aggression,Impact Player Era,Gujarat Titans,89,10,5.09,1,8,30,48.0,11.0,0,0,0,0
+1426271,2024,Hyper Aggression,Impact Player Era,Mumbai Indians,192,7,9.6,10,14,54,76.0,62.0,1,0,0,0
+1426272,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,176,6,8.8,7,14,51,54.0,71.0,0,0,0,0
+1426273,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,266,7,13.3,22,18,125,80.0,61.0,1,1,1,1
+1426274,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,222,6,11.1,7,27,75,74.0,73.0,1,1,1,0
+1426275,2024,Hyper Aggression,Impact Player Era,Punjab Kings,142,10,7.1,5,12,56,41.0,45.0,0,0,0,0
+1426276,2024,Hyper Aggression,Impact Player Era,Mumbai Indians,179,9,8.95,8,14,45,86.0,48.0,0,0,0,0
+1426277,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,210,4,10.5,10,19,49,86.0,75.0,1,1,0,0
+1426278,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,224,4,11.2,16,18,44,83.0,97.0,1,1,1,0
+1426279,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,206,7,10.3,8,18,61,81.0,64.0,1,1,0,0
+1426280,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,261,6,13.05,18,22,76,114.0,71.0,1,1,1,1
+1426281,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,257,4,12.85,17,22,92,98.0,67.0,1,1,1,1
+1426282,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,196,5,9.8,2,20,46,104.0,46.0,1,0,0,0
+1426283,2024,Hyper Aggression,Impact Player Era,Gujarat Titans,200,3,10.0,10,15,42,96.0,62.0,1,1,0,0
+1426284,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,212,3,10.6,8,20,50,98.0,64.0,1,1,0,0
+1426285,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,153,9,7.65,5,16,67,45.0,41.0,0,0,0,0
+1426286,2024,Hyper Aggression,Impact Player Era,Mumbai Indians,144,7,7.2,4,12,28,68.0,48.0,0,0,0,0
+1426287,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,162,7,8.1,4,13,55,47.0,60.0,0,0,0,0
+1426288,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,201,3,10.05,15,13,37,94.0,70.0,1,1,0,0
+1426289,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,169,10,8.52,9,12,57,71.0,41.0,0,0,0,0
+1426290,2024,Hyper Aggression,Impact Player Era,Gujarat Titans,147,10,7.54,5,17,23,79.0,45.0,0,0,0,0
+1426291,2024,Hyper Aggression,Impact Player Era,Chennai Super Kings,167,9,8.35,5,15,60,57.0,50.0,0,0,0,0
+1426292,2024,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,235,6,11.75,13,21,70,101.0,64.0,1,1,1,0
+1426293,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,173,8,8.65,5,13,56,64.0,53.0,0,0,0,0
+1426294,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,221,8,11.05,12,22,78,78.0,65.0,1,1,1,0
+1426295,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,165,4,8.25,4,16,27,75.0,63.0,0,0,0,0
+1426296,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,241,7,12.05,16,19,56,108.0,77.0,1,1,1,0
+1426297,2024,Hyper Aggression,Impact Player Era,Gujarat Titans,231,3,11.55,14,15,58,132.0,41.0,1,1,1,0
+1426299,2024,Hyper Aggression,Impact Player Era,Rajasthan Royals,141,5,7.05,6,7,42,52.0,47.0,0,0,0,0
+1426300,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,187,9,9.35,11,10,61,77.0,49.0,1,0,0,0
+1426302,2024,Hyper Aggression,Impact Player Era,Delhi Capitals,208,4,10.4,10,18,73,63.0,72.0,1,1,0,0
+1426303,2024,Hyper Aggression,Impact Player Era,Rajasthan Royals,144,9,7.2,2,18,38,65.0,41.0,0,0,0,0
+1426305,2024,Hyper Aggression,Impact Player Era,Lucknow Super Giants,214,6,10.7,14,16,49,110.0,55.0,1,1,0,0
+1426306,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,218,5,10.9,16,14,42,96.0,80.0,1,1,0,0
+1426307,2024,Hyper Aggression,Impact Player Era,Punjab Kings,214,5,10.7,12,17,61,98.0,55.0,1,1,0,0
+1426309,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,159,10,8.15,6,13,45,80.0,34.0,0,0,0,0
+1426310,2024,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,172,8,8.6,8,13,50,75.0,47.0,0,0,0,0
+1426311,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,175,9,8.75,9,11,68,64.0,43.0,0,0,0,0
+1426312,2024,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,113,10,6.11,3,8,40,50.0,23.0,0,0,0,0
+1473438,2025,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,174,8,8.7,8,18,60,85.0,29.0,0,0,0,0
+1473439,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,286,6,14.3,12,34,94,114.0,78.0,1,1,1,1
+1473440,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,155,9,7.75,5,13,52,58.0,45.0,0,0,0,0
+1473441,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,209,8,10.45,16,15,64,106.0,39.0,1,1,0,0
+1473442,2025,Hyper Aggression,Impact Player Era,Punjab Kings,243,5,12.15,16,22,73,83.0,87.0,1,1,1,0
+1473443,2025,Hyper Aggression,Impact Player Era,Rajasthan Royals,151,9,7.55,7,11,54,56.0,41.0,0,0,0,0
+1473444,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,190,9,9.5,12,10,62,81.0,47.0,1,0,0,0
+1473445,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,196,7,9.8,12,15,56,82.0,58.0,1,0,0,0
+1473446,2025,Hyper Aggression,Impact Player Era,Gujarat Titans,196,8,9.8,9,13,66,74.0,56.0,1,0,0,0
+1473447,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,163,10,8.73,8,12,58,82.0,23.0,0,0,0,0
+1473448,2025,Hyper Aggression,Impact Player Era,Rajasthan Royals,182,9,9.1,9,15,79,66.0,37.0,1,0,0,0
+1473449,2025,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,116,10,7.1,6,9,41,60.0,15.0,0,0,0,0
+1473450,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,171,7,8.55,8,15,39,78.0,54.0,0,0,0,0
+1473451,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,169,8,8.45,9,15,38,67.0,64.0,0,0,0,0
+1473452,2025,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,200,6,10.0,11,17,53,69.0,78.0,1,1,0,0
+1473453,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,203,8,10.15,8,21,69,77.0,57.0,1,1,0,0
+1473454,2025,Hyper Aggression,Impact Player Era,Delhi Capitals,183,6,9.15,7,15,51,87.0,45.0,1,0,0,0
+1473455,2025,Hyper Aggression,Impact Player Era,Rajasthan Royals,205,4,10.25,10,17,53,89.0,63.0,1,1,0,0
+1473456,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,238,3,11.9,15,18,59,111.0,68.0,1,1,1,0
+1473457,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,152,8,7.6,2,19,45,60.0,47.0,0,0,0,0
+1473458,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,221,5,11.05,13,18,73,78.0,70.0,1,1,1,0
+1473459,2025,Hyper Aggression,Impact Player Era,Punjab Kings,219,6,10.95,16,11,75,89.0,55.0,1,1,0,0
+1473460,2025,Hyper Aggression,Impact Player Era,Gujarat Titans,217,6,10.85,9,20,56,89.0,72.0,1,1,0,0
+1473461,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,163,7,8.15,10,9,64,53.0,46.0,0,0,0,0
+1473462,2025,Hyper Aggression,Impact Player Era,Chennai Super Kings,103,9,5.15,1,8,31,43.0,29.0,0,0,0,0
+1473463,2025,Hyper Aggression,Impact Player Era,Gujarat Titans,180,6,9.0,3,18,54,81.0,45.0,1,0,0,0
+1473464,2025,Hyper Aggression,Impact Player Era,Punjab Kings,245,6,12.25,16,18,89,88.0,68.0,1,1,1,0
+1473465,2025,Hyper Aggression,Impact Player Era,Rajasthan Royals,173,4,8.65,5,18,45,69.0,59.0,0,0,0,0
+1473466,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,205,5,10.25,10,22,59,87.0,59.0,1,1,0,0
+1473467,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,166,7,8.3,10,11,42,67.0,57.0,0,0,0,0
+1473468,2025,Hyper Aggression,Impact Player Era,Punjab Kings,111,10,7.16,5,10,54,55.0,2.0,0,0,0,0
+1473469,2025,Hyper Aggression,Impact Player Era,Delhi Capitals,188,5,9.4,7,17,46,65.0,77.0,1,0,0,0
+1473470,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,162,5,8.1,5,14,46,59.0,57.0,0,0,0,0
+1473472,2025,Hyper Aggression,Impact Player Era,Delhi Capitals,203,8,10.15,10,15,73,77.0,53.0,1,1,0,0
+1473473,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,180,5,9.0,8,12,46,75.0,59.0,1,0,0,0
+1473474,2025,Hyper Aggression,Impact Player Era,Punjab Kings,157,6,7.85,5,12,62,57.0,38.0,0,0,0,0
+1473475,2025,Hyper Aggression,Impact Player Era,Chennai Super Kings,176,5,8.8,8,12,48,70.0,58.0,0,0,0,0
+1473476,2025,Hyper Aggression,Impact Player Era,Gujarat Titans,198,3,9.9,5,24,45,94.0,59.0,1,0,0,0
+1473477,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,159,6,7.95,4,14,51,67.0,41.0,0,0,0,0
+1473478,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,143,8,7.15,6,12,24,66.0,53.0,0,0,0,0
+1473479,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,205,5,10.25,6,22,59,97.0,49.0,1,1,0,0
+1473480,2025,Hyper Aggression,Impact Player Era,Chennai Super Kings,154,10,7.77,6,13,50,77.0,27.0,0,0,0,0
+1473481,2025,Hyper Aggression,Impact Player Era,Punjab Kings,201,4,10.05,11,18,56,105.0,40.0,1,1,0,0
+1473482,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,215,7,10.75,14,18,66,91.0,58.0,1,1,0,0
+1473483,2025,Hyper Aggression,Impact Player Era,Delhi Capitals,162,8,8.1,5,15,52,56.0,54.0,0,0,0,0
+1473484,2025,Hyper Aggression,Impact Player Era,Gujarat Titans,209,4,10.45,11,13,53,96.0,60.0,1,1,0,0
+1473485,2025,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,204,9,10.2,8,21,79,80.0,45.0,1,1,0,0
+1473486,2025,Hyper Aggression,Impact Player Era,Chennai Super Kings,190,10,9.83,7,19,48,86.0,56.0,1,0,0,0
+1473487,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,217,2,10.85,7,26,58,88.0,71.0,1,1,0,0
+1473488,2025,Hyper Aggression,Impact Player Era,Gujarat Titans,224,6,11.2,9,22,82,80.0,62.0,1,1,1,0
+1473489,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,213,5,10.65,14,20,71,73.0,69.0,1,1,0,0
+1473490,2025,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,206,4,10.3,12,16,56,65.0,85.0,1,1,0,0
+1473491,2025,Hyper Aggression,Impact Player Era,Punjab Kings,236,5,11.8,16,18,66,95.0,75.0,1,1,1,0
+1473494,2025,Hyper Aggression,Impact Player Era,Kolkata Knight Riders,179,6,8.95,8,16,67,57.0,55.0,0,0,0,0
+1473497,2025,Hyper Aggression,Impact Player Era,Punjab Kings,219,5,10.95,10,22,58,89.0,72.0,1,1,0,0
+1473498,2025,Hyper Aggression,Impact Player Era,Delhi Capitals,199,3,9.95,10,17,45,91.0,63.0,1,0,0,0
+1473499,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,205,7,10.25,10,18,69,77.0,59.0,1,1,0,0
+1473500,2025,Hyper Aggression,Impact Player Era,Chennai Super Kings,187,8,9.35,8,16,68,78.0,41.0,1,0,0,0
+1473501,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,180,5,9.0,10,14,54,60.0,66.0,1,0,0,0
+1473502,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,235,2,11.75,17,17,53,107.0,75.0,1,1,1,0
+1473503,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,231,6,11.55,15,16,71,97.0,63.0,1,1,1,0
+1473504,2025,Hyper Aggression,Impact Player Era,Chennai Super Kings,230,5,11.5,15,18,68,95.0,67.0,1,1,1,0
+1473505,2025,Hyper Aggression,Impact Player Era,Sunrisers Hyderabad,278,3,13.9,19,22,79,125.0,74.0,1,1,1,1
+1473506,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,184,7,9.2,8,17,52,79.0,53.0,1,0,0,0
+1473507,2025,Hyper Aggression,Impact Player Era,Lucknow Super Giants,227,3,11.35,14,17,55,109.0,63.0,1,1,1,0
+1473508,2025,Hyper Aggression,Impact Player Era,Punjab Kings,101,10,7.13,4,7,48,53.0,,0,0,0,0
+1473509,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,228,5,11.4,17,14,79,81.0,68.0,1,1,1,0
+1473510,2025,Hyper Aggression,Impact Player Era,Mumbai Indians,203,6,10.15,8,18,65,81.0,57.0,1,1,0,0
+1473511,2025,Hyper Aggression,Impact Player Era,Royal Challengers Bengaluru,190,9,9.5,9,11,55,77.0,58.0,1,0,0,0
+1485779,2025,Hyper Aggression,Impact Player Era,Punjab Kings,206,8,10.3,10,17,60,82.0,64.0,1,1,0,0
+1527674,2026,nan,Impact Player Era,Sunrisers Hyderabad,201,9,10.05,12,15,49,93.0,59.0,1,1,0,0
+1527675,2026,nan,Impact Player Era,Kolkata Knight Riders,220,4,11.0,10,20,78,89.0,53.0,1,1,1,0
+1527676,2026,nan,Impact Player Era,Chennai Super Kings,127,10,6.46,5,8,41,52.0,34.0,0,0,0,0
+1527677,2026,nan,Impact Player Era,Gujarat Titans,162,6,8.1,3,15,54,74.0,34.0,0,0,0,0
+1527678,2026,nan,Impact Player Era,Lucknow Super Giants,141,10,7.55,5,11,48,73.0,20.0,0,0,0,0
+1527679,2026,nan,Impact Player Era,Sunrisers Hyderabad,226,8,11.3,9,24,84,84.0,58.0,1,1,1,0
+1527680,2026,nan,Impact Player Era,Chennai Super Kings,209,5,10.45,7,21,57,88.0,64.0,1,1,0,0
+1527681,2026,nan,Impact Player Era,Mumbai Indians,162,6,8.1,4,17,41,76.0,45.0,0,0,0,0
+1527682,2026,nan,Impact Player Era,Rajasthan Royals,210,6,10.5,12,18,69,91.0,50.0,1,1,0,0
+1527683,2026,nan,Impact Player Era,Sunrisers Hyderabad,156,9,7.8,8,11,22,92.0,42.0,0,0,0,0
+1527684,2026,nan,Impact Player Era,Royal Challengers Bengaluru,250,3,12.5,19,14,51,102.0,97.0,1,1,1,1
+1527687,2026,nan,Impact Player Era,Gujarat Titans,210,4,10.5,13,16,68,93.0,49.0,1,1,0,0
+1527688,2026,nan,Impact Player Era,Kolkata Knight Riders,181,4,9.05,7,18,56,59.0,66.0,1,0,0,0
+1527689,2026,nan,Impact Player Era,Royal Challengers Bengaluru,201,8,10.05,7,20,61,78.0,62.0,1,1,0,0
+1527690,2026,nan,Impact Player Era,Sunrisers Hyderabad,219,6,10.95,13,15,105,71.0,43.0,1,1,0,0
+1527691,2026,nan,Impact Player Era,Chennai Super Kings,212,2,10.6,9,21,61,99.0,52.0,1,1,0,0
+1527692,2026,nan,Impact Player Era,Lucknow Super Giants,164,8,8.2,7,17,60,50.0,54.0,0,0,0,0
+1527693,2026,nan,Impact Player Era,Royal Challengers Bengaluru,240,4,12.0,15,18,71,116.0,53.0,1,1,1,0
+1529264,2026,nan,Impact Player Era,Sunrisers Hyderabad,216,6,10.8,15,15,51,103.0,62.0,1,1,0,0
+1529265,2026,nan,Impact Player Era,Chennai Super Kings,192,5,9.6,9,18,72,70.0,50.0,1,0,0,0
+1529266,2026,nan,Impact Player Era,Lucknow Super Giants,146,10,7.3,6,11,35,77.0,34.0,0,0,0,0
+1529267,2026,nan,Impact Player Era,Mumbai Indians,195,6,9.75,11,13,48,97.0,50.0,1,0,0,0
+1529268,2026,nan,Impact Player Era,Kolkata Knight Riders,180,10,9.0,9,16,37,111.0,32.0,1,0,0,0
+1529269,2026,nan,Impact Player Era,Royal Challengers Bengaluru,175,8,8.75,7,12,59,87.0,29.0,0,0,0,0
+1529270,2026,nan,Impact Player Era,Sunrisers Hyderabad,194,9,9.7,9,18,75,79.0,40.0,1,0,0,0
+1529271,2026,nan,Impact Player Era,Rajasthan Royals,155,9,7.75,5,13,63,55.0,37.0,0,0,0,0
+1529272,2026,nan,Impact Player Era,Punjab Kings,254,7,12.7,21,16,63,130.0,61.0,1,1,1,1
+1529273,2026,nan,Impact Player Era,Mumbai Indians,199,5,9.95,10,17,46,76.0,77.0,1,0,0,0
+1529274,2026,nan,Impact Player Era,Sunrisers Hyderabad,242,2,12.1,16,17,67,116.0,59.0,1,1,1,0
+1529275,2026,nan,Impact Player Era,Rajasthan Royals,159,6,7.95,3,17,44,63.0,52.0,0,0,0,0
+1529276,2026,nan,Impact Player Era,Chennai Super Kings,207,6,10.35,12,19,73,76.0,58.0,1,1,0,0
+1529277,2026,nan,Impact Player Era,Gujarat Titans,205,3,10.25,10,17,57,98.0,50.0,1,1,0,0
+1529278,2026,nan,Impact Player Era,Delhi Capitals,264,2,13.2,13,29,68,121.0,75.0,1,1,1,1
+1529279,2026,nan,Impact Player Era,Rajasthan Royals,228,6,11.4,16,20,76,108.0,44.0,1,1,1,0
+1529280,2026,nan,Impact Player Era,Chennai Super Kings,158,7,7.9,6,18,28,68.0,62.0,0,0,0,0
+1529281,2026,nan,Impact Player Era,Kolkata Knight Riders,155,7,7.75,9,8,31,62.0,62.0,0,0,0,0
+1529282,2026,nan,Impact Player Era,Delhi Capitals,75,10,4.55,1,8,13,58.0,4.0,0,0,0,0
+1529283,2026,nan,Impact Player Era,Punjab Kings,222,4,11.1,12,18,65,85.0,72.0,1,1,1,0
+1529284,2026,nan,Impact Player Era,Mumbai Indians,243,5,12.15,14,21,78,103.0,62.0,1,1,1,0
+1529285,2026,nan,Impact Player Era,Royal Challengers Bengaluru,155,10,8.02,7,17,59,73.0,23.0,0,0,0,0
+1529286,2026,nan,Impact Player Era,Rajasthan Royals,225,6,11.25,14,17,56,91.0,78.0,1,1,1,0
+1529287,2026,nan,Impact Player Era,Mumbai Indians,159,7,7.95,10,10,57,63.0,39.0,0,0,0,0
+1529288,2026,nan,Impact Player Era,Sunrisers Hyderabad,165,10,8.68,8,18,71,68.0,26.0,0,0,0,0
+1529289,2026,nan,Impact Player Era,Punjab Kings,163,9,8.15,7,14,35,83.0,45.0,0,0,0,0
+1529290,2026,nan,Impact Player Era,Lucknow Super Giants,228,5,11.4,16,12,90,85.0,53.0,1,1,1,0
+335982,2008,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,222,3,11.1,14,15,61,93.0,68.0,1,1,1,0
+335983,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,240,5,12.0,16,20,53,108.0,79.0,1,1,1,0
+335984,2008,Classical IPL,Pre-Impact Era,Rajasthan Royals,129,8,6.45,3,14,40,56.0,33.0,0,0,0,0
+335985,2008,Classical IPL,Pre-Impact Era,Mumbai Indians,165,7,8.25,5,18,47,58.0,60.0,0,0,0,0
+335987,2008,Classical IPL,Pre-Impact Era,Punjab Kings,166,8,8.37,7,18,54,61.0,51.0,0,0,0,0
+335989,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,208,5,10.4,6,24,53,90.0,65.0,1,1,0,0
+335991,2008,Classical IPL,Pre-Impact Era,Punjab Kings,182,10,9.1,5,18,60,78.0,44.0,1,0,0,0
+335992,2008,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,135,8,6.75,7,12,57,38.0,40.0,0,0,0,0
+335993,2008,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,147,9,7.35,4,14,61,43.0,43.0,0,0,0,0
+335995,2008,Classical IPL,Pre-Impact Era,Delhi Capitals,158,8,7.9,2,18,45,62.0,51.0,0,0,0,0
+335996,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,178,5,8.9,8,17,36,66.0,76.0,0,0,0,0
+335997,2008,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,137,8,6.85,3,15,40,47.0,50.0,0,0,0,0
+335998,2008,Classical IPL,Pre-Impact Era,Delhi Capitals,191,5,9.55,5,21,58,93.0,40.0,1,0,0,0
+336000,2008,Classical IPL,Pre-Impact Era,Rajasthan Royals,196,7,9.8,5,22,45,97.0,54.0,1,0,0,0
+336001,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,169,6,8.45,5,17,47,79.0,43.0,0,0,0,0
+336003,2008,Classical IPL,Pre-Impact Era,Punjab Kings,178,6,8.9,4,22,49,70.0,59.0,0,0,0,0
+336004,2008,Classical IPL,Pre-Impact Era,Mumbai Indians,162,8,8.1,8,14,50,62.0,50.0,0,0,0,0
+336005,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,109,10,5.74,1,12,38,53.0,18.0,0,0,0,0
+336006,2008,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,126,10,6.52,1,16,26,71.0,29.0,0,0,0,0
+336008,2008,Classical IPL,Pre-Impact Era,Rajasthan Royals,103,10,6.31,2,9,48,54.0,1.0,0,0,0,0
+336009,2008,Classical IPL,Pre-Impact Era,Delhi Capitals,187,5,9.35,3,22,50,83.0,54.0,1,0,0,0
+336013,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,181,4,9.05,7,14,53,91.0,37.0,1,0,0,0
+336015,2008,Classical IPL,Pre-Impact Era,Delhi Capitals,156,7,7.8,5,10,47,49.0,60.0,0,0,0,0
+336016,2008,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,143,8,7.15,2,13,50,52.0,41.0,0,0,0,0
+336017,2008,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,133,6,6.65,3,10,35,60.0,38.0,0,0,0,0
+336018,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,156,6,7.8,3,21,28,61.0,67.0,0,0,0,0
+336019,2008,Classical IPL,Pre-Impact Era,Punjab Kings,221,3,11.05,14,20,51,93.0,77.0,1,1,1,0
+336021,2008,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,67,10,4.37,1,7,27,40.0,0.0,0,0,0,0
+336023,2008,Classical IPL,Pre-Impact Era,Rajasthan Royals,197,1,9.85,3,21,51,92.0,54.0,1,0,0,0
+336026,2008,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,154,7,7.7,6,14,41,61.0,52.0,0,0,0,0
+336027,2008,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,147,8,7.35,6,13,32,70.0,45.0,0,0,0,0
+336028,2008,Classical IPL,Pre-Impact Era,Punjab Kings,189,4,9.45,8,18,43,91.0,55.0,1,0,0,0
+336029,2008,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,126,8,6.3,1,14,23,53.0,50.0,0,0,0,0
+336032,2008,Classical IPL,Pre-Impact Era,Mumbai Indians,176,8,8.8,7,18,60,63.0,53.0,0,0,0,0
+336033,2008,Classical IPL,Pre-Impact Era,Rajasthan Royals,211,5,10.55,9,20,67,100.0,44.0,1,1,0,0
+336035,2008,Classical IPL,Pre-Impact Era,Punjab Kings,174,6,8.7,5,17,47,86.0,41.0,0,0,0,0
+336036,2008,Classical IPL,Pre-Impact Era,Mumbai Indians,145,7,7.25,1,14,29,68.0,48.0,0,0,0,0
+336038,2008,Classical IPL,Pre-Impact Era,Rajasthan Royals,192,9,9.6,10,19,58,84.0,50.0,1,0,0,0
+336039,2008,Classical IPL,Pre-Impact Era,Punjab Kings,112,8,5.6,2,11,35,33.0,44.0,0,0,0,0
+336040,2008,Classical IPL,Pre-Impact Era,Chennai Super Kings,163,5,8.15,7,9,42,75.0,46.0,0,0,0,0
+392181,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,165,7,8.25,3,19,40,65.0,60.0,0,0,0,0
+392182,2009,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,133,8,6.65,2,15,29,58.0,46.0,0,0,0,0
+392185,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,179,5,8.95,6,15,68,67.0,44.0,0,0,0,0
+392189,2009,Classical IPL,Pre-Impact Era,Delhi Capitals,189,5,9.45,8,16,59,64.0,66.0,1,0,0,0
+392190,2009,Classical IPL,Pre-Impact Era,Rajasthan Royals,150,6,7.5,5,11,54,53.0,43.0,0,0,0,0
+392191,2009,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,168,9,8.4,5,16,49,69.0,50.0,0,0,0,0
+392194,2009,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,149,7,7.45,5,8,45,55.0,49.0,0,0,0,0
+392195,2009,Classical IPL,Pre-Impact Era,Punjab Kings,139,6,6.95,3,12,38,60.0,41.0,0,0,0,0
+392197,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,187,6,9.35,10,11,61,90.0,36.0,1,0,0,0
+392198,2009,Classical IPL,Pre-Impact Era,Delhi Capitals,143,7,7.15,3,14,42,59.0,42.0,0,0,0,0
+392199,2009,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,139,6,6.95,2,12,45,49.0,45.0,0,0,0,0
+392200,2009,Classical IPL,Pre-Impact Era,Punjab Kings,119,8,5.95,2,4,26,60.0,33.0,0,0,0,0
+392202,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,164,5,8.2,6,15,40,64.0,60.0,0,0,0,0
+392203,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,148,6,7.4,6,8,40,48.0,60.0,0,0,0,0
+392204,2009,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,145,9,7.25,5,13,38,62.0,45.0,0,0,0,0
+392206,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,163,10,8.15,5,15,53,77.0,33.0,0,0,0,0
+392207,2009,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,153,3,7.65,3,16,28,64.0,61.0,0,0,0,0
+392208,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,149,4,7.45,3,13,25,61.0,63.0,0,0,0,0
+392210,2009,Classical IPL,Pre-Impact Era,Rajasthan Royals,211,4,10.55,8,25,57,79.0,75.0,1,1,0,0
+392211,2009,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,154,3,7.7,4,14,54,49.0,51.0,0,0,0,0
+392213,2009,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,105,10,5.25,3,6,29,47.0,29.0,0,0,0,0
+392215,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,116,10,5.8,3,7,30,44.0,42.0,0,0,0,0
+392217,2009,Classical IPL,Pre-Impact Era,Rajasthan Royals,140,7,7.0,5,11,34,65.0,41.0,0,0,0,0
+392218,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,157,2,7.85,4,10,46,58.0,53.0,0,0,0,0
+392219,2009,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,123,8,6.15,5,6,37,40.0,46.0,0,0,0,0
+392221,2009,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,173,4,8.65,5,17,38,64.0,71.0,0,0,0,0
+392222,2009,Classical IPL,Pre-Impact Era,Punjab Kings,119,9,5.95,3,10,51,41.0,27.0,0,0,0,0
+392224,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,129,10,6.56,3,12,52,53.0,24.0,0,0,0,0
+392225,2009,Classical IPL,Pre-Impact Era,Rajasthan Royals,145,7,7.25,3,16,42,81.0,22.0,0,0,0,0
+392226,2009,Classical IPL,Pre-Impact Era,Delhi Capitals,120,9,6.0,1,6,38,59.0,23.0,0,0,0,0
+392227,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,147,5,7.35,6,9,49,47.0,51.0,0,0,0,0
+392230,2009,Classical IPL,Pre-Impact Era,Delhi Capitals,150,3,7.5,2,11,35,60.0,55.0,0,0,0,0
+392231,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,188,3,9.4,6,16,54,69.0,65.0,1,0,0,0
+392232,2009,Classical IPL,Pre-Impact Era,Delhi Capitals,134,7,6.7,1,8,37,52.0,45.0,0,0,0,0
+392233,2009,Classical IPL,Pre-Impact Era,Rajasthan Royals,101,9,5.05,3,7,46,33.0,22.0,0,0,0,0
+392234,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,116,9,5.8,2,11,50,46.0,20.0,0,0,0,0
+392235,2009,Classical IPL,Pre-Impact Era,Mumbai Indians,165,8,8.25,2,18,30,79.0,56.0,0,0,0,0
+392238,2009,Classical IPL,Pre-Impact Era,Chennai Super Kings,146,5,7.3,4,11,52,55.0,39.0,0,0,0,0
+419107,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,212,7,10.6,6,23,69,90.0,53.0,1,1,0,0
+419108,2010,Classical IPL,Pre-Impact Era,Punjab Kings,142,9,7.1,2,14,44,69.0,29.0,0,0,0,0
+419109,2010,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,135,7,6.75,2,13,24,65.0,46.0,0,0,0,0
+419111,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,141,6,7.05,4,14,47,44.0,50.0,0,0,0,0
+419112,2010,Classical IPL,Pre-Impact Era,Punjab Kings,203,3,10.15,7,20,50,83.0,70.0,1,1,0,0
+419113,2010,Classical IPL,Pre-Impact Era,Chennai Super Kings,164,3,8.2,4,16,31,65.0,68.0,0,0,0,0
+419114,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,218,7,10.9,9,19,67,98.0,53.0,1,1,0,0
+419115,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,92,10,4.64,2,5,31,47.0,14.0,0,0,0,0
+419116,2010,Classical IPL,Pre-Impact Era,Delhi Capitals,185,6,9.25,5,21,52,87.0,46.0,1,0,0,0
+419118,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,168,7,8.4,2,20,56,68.0,44.0,0,0,0,0
+419119,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,151,9,7.55,2,16,45,57.0,49.0,0,0,0,0
+419121,2010,Classical IPL,Pre-Impact Era,Punjab Kings,136,8,6.8,3,14,38,60.0,38.0,0,0,0,0
+419122,2010,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,155,3,7.75,2,15,41,61.0,53.0,0,0,0,0
+419123,2010,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,171,5,8.55,8,14,38,66.0,67.0,0,0,0,0
+419124,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,183,5,9.15,3,21,53,80.0,50.0,1,0,0,0
+419125,2010,Classical IPL,Pre-Impact Era,Chennai Super Kings,180,2,9.0,3,18,51,75.0,54.0,1,0,0,0
+419127,2010,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,183,5,9.15,3,20,50,76.0,57.0,1,0,0,0
+419128,2010,Classical IPL,Pre-Impact Era,Delhi Capitals,183,4,9.15,5,15,64,64.0,55.0,1,0,0,0
+419129,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,177,8,8.85,7,15,58,71.0,48.0,0,0,0,0
+419131,2010,Classical IPL,Pre-Impact Era,Delhi Capitals,177,4,8.85,7,15,62,73.0,42.0,0,0,0,0
+419132,2010,Classical IPL,Pre-Impact Era,Punjab Kings,163,10,8.15,1,14,48,70.0,45.0,0,0,0,0
+419133,2010,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,161,4,8.05,5,16,52,65.0,44.0,0,0,0,0
+419134,2010,Classical IPL,Pre-Impact Era,Delhi Capitals,188,6,9.4,6,17,52,68.0,68.0,1,0,0,0
+419136,2010,Classical IPL,Pre-Impact Era,Punjab Kings,181,5,9.05,3,20,41,78.0,62.0,1,0,0,0
+419137,2010,Classical IPL,Pre-Impact Era,Chennai Super Kings,246,5,12.3,17,19,66,104.0,76.0,1,1,1,0
+419139,2010,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,200,3,10.0,10,16,53,96.0,51.0,1,1,0,0
+419140,2010,Classical IPL,Pre-Impact Era,Delhi Capitals,184,5,9.2,11,14,54,71.0,59.0,1,0,0,0
+419142,2010,Classical IPL,Pre-Impact Era,Chennai Super Kings,165,4,8.25,2,14,42,82.0,41.0,0,0,0,0
+419143,2010,Classical IPL,Pre-Impact Era,Punjab Kings,153,6,7.65,4,13,52,74.0,27.0,0,0,0,0
+419144,2010,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,181,3,9.05,6,17,50,76.0,55.0,1,0,0,0
+419146,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,154,9,7.7,2,15,51,58.0,45.0,0,0,0,0
+419148,2010,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,160,9,8.0,8,13,61,63.0,36.0,0,0,0,0
+419149,2010,Classical IPL,Pre-Impact Era,Delhi Capitals,111,10,5.64,0,8,45,36.0,30.0,0,0,0,0
+419150,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,174,5,8.7,3,20,47,59.0,68.0,0,0,0,0
+419152,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,183,4,9.15,7,14,44,64.0,75.0,1,0,0,0
+419153,2010,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,139,8,6.95,5,9,22,71.0,46.0,0,0,0,0
+419154,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,130,6,6.5,1,14,30,57.0,43.0,0,0,0,0
+419155,2010,Classical IPL,Pre-Impact Era,Chennai Super Kings,112,9,5.55,1,10,39,35.0,38.0,0,0,0,0
+419157,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,191,4,9.55,10,14,34,104.0,53.0,1,0,0,0
+419158,2010,Classical IPL,Pre-Impact Era,Rajasthan Royals,132,9,6.6,2,14,46,55.0,31.0,0,0,0,0
+419159,2010,Classical IPL,Pre-Impact Era,Punjab Kings,192,3,9.6,8,19,49,82.0,61.0,1,0,0,0
+419161,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,133,8,6.65,2,12,42,44.0,47.0,0,0,0,0
+419162,2010,Classical IPL,Pre-Impact Era,Mumbai Indians,184,5,9.2,7,14,54,53.0,77.0,1,0,0,0
+419165,2010,Classical IPL,Pre-Impact Era,Chennai Super Kings,168,5,8.4,8,11,40,68.0,60.0,0,0,0,0
+501198,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,153,4,7.65,4,14,45,62.0,46.0,0,0,0,0
+501201,2011,Classical IPL,Pre-Impact Era,Delhi Capitals,95,10,5.38,2,9,38,49.0,8.0,0,0,0,0
+501204,2011,Classical IPL,Pre-Impact Era,Delhi Capitals,151,6,7.55,6,14,30,59.0,62.0,0,0,0,0
+501205,2011,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,140,4,7.0,3,12,24,67.0,49.0,0,0,0,0
+501206,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,188,4,9.4,6,18,31,95.0,62.0,1,0,0,0
+501209,2011,Classical IPL,Pre-Impact Era,Rajasthan Royals,159,4,7.95,5,10,31,71.0,57.0,0,0,0,0
+501211,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,183,5,9.15,5,20,45,81.0,57.0,1,0,0,0
+501214,2011,Classical IPL,Pre-Impact Era,Rajasthan Royals,81,10,5.28,1,6,36,44.0,1.0,0,0,0,0
+501220,2011,Classical IPL,Pre-Impact Era,Punjab Kings,195,7,9.75,7,19,77,92.0,26.0,1,0,0,0
+501221,2011,Classical IPL,Pre-Impact Era,Mumbai Indians,164,4,8.2,7,14,40,67.0,57.0,0,0,0,0
+501222,2011,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,171,5,8.55,4,15,50,64.0,57.0,0,0,0,0
+501223,2011,Classical IPL,Pre-Impact Era,Delhi Capitals,231,4,11.55,12,20,70,103.0,58.0,1,1,1,0
+501227,2011,Classical IPL,Pre-Impact Era,Delhi Capitals,160,6,8.0,5,13,42,73.0,45.0,0,0,0,0
+501230,2011,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,148,7,7.4,4,12,42,63.0,43.0,0,0,0,0
+501231,2011,Classical IPL,Pre-Impact Era,Mumbai Indians,94,8,4.7,2,4,31,36.0,27.0,0,0,0,0
+501234,2011,Classical IPL,Pre-Impact Era,Punjab Kings,119,6,5.95,1,11,40,46.0,33.0,0,0,0,0
+501237,2011,Classical IPL,Pre-Impact Era,Mumbai Indians,159,5,7.95,4,17,35,79.0,45.0,0,0,0,0
+501240,2011,Classical IPL,Pre-Impact Era,Rajasthan Royals,147,6,7.35,0,18,47,66.0,34.0,0,0,0,0
+501244,2011,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,205,6,10.25,11,23,48,107.0,50.0,1,1,0,0
+501246,2011,Classical IPL,Pre-Impact Era,Mumbai Indians,178,4,8.9,5,21,50,79.0,49.0,0,0,0,0
+501249,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,196,3,9.8,6,19,55,81.0,60.0,1,0,0,0
+501251,2011,Classical IPL,Pre-Impact Era,Punjab Kings,163,8,8.15,3,15,39,85.0,39.0,0,0,0,0
+501252,2011,Classical IPL,Pre-Impact Era,Rajasthan Royals,146,6,7.3,3,12,43,69.0,34.0,0,0,0,0
+501253,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,176,4,8.8,8,15,42,63.0,71.0,0,0,0,0
+501257,2011,Classical IPL,Pre-Impact Era,Punjab Kings,170,6,8.5,6,20,43,83.0,44.0,0,0,0,0
+501260,2011,Classical IPL,Pre-Impact Era,Punjab Kings,232,2,11.6,15,17,30,143.0,59.0,1,1,1,0
+501263,2011,Classical IPL,Pre-Impact Era,Mumbai Indians,133,5,6.65,1,13,26,68.0,39.0,0,0,0,0
+501266,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,128,8,6.4,7,7,23,56.0,49.0,0,0,0,0
+501267,2011,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,175,7,8.75,7,16,46,75.0,54.0,0,0,0,0
+501268,2011,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,175,4,8.75,7,13,44,78.0,53.0,0,0,0,0
+501269,2011,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,147,7,7.35,3,15,25,77.0,45.0,0,0,0,0
+501270,2011,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,185,4,9.25,8,13,68,82.0,35.0,1,0,0,0
+501271,2011,Classical IPL,Pre-Impact Era,Chennai Super Kings,205,5,10.25,13,7,56,105.0,44.0,1,1,0,0
+548306,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,112,10,5.65,1,6,42,53.0,17.0,0,0,0,0
+548309,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,191,4,9.55,3,23,57,70.0,64.0,1,0,0,0
+548310,2012,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,157,8,7.85,5,14,46,62.0,49.0,0,0,0,0
+548312,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,164,5,8.2,6,13,37,79.0,48.0,0,0,0,0
+548315,2012,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,165,8,8.25,6,15,60,68.0,37.0,0,0,0,0
+548316,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,110,8,5.5,3,7,41,39.0,30.0,0,0,0,0
+548317,2012,Classical IPL,Pre-Impact Era,Mumbai Indians,197,6,9.85,12,14,54,83.0,60.0,1,0,0,0
+548318,2012,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,205,8,10.25,12,14,56,93.0,56.0,1,1,0,0
+548320,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,131,5,6.55,2,13,45,40.0,46.0,0,0,0,0
+548323,2012,Classical IPL,Pre-Impact Era,Punjab Kings,134,9,6.7,5,7,26,61.0,47.0,0,0,0,0
+548324,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,195,2,9.75,10,19,43,70.0,82.0,1,0,0,0
+548325,2012,Classical IPL,Pre-Impact Era,Mumbai Indians,92,10,4.76,1,10,23,56.0,13.0,0,0,0,0
+548328,2012,Classical IPL,Pre-Impact Era,Punjab Kings,124,7,6.2,1,9,45,44.0,35.0,0,0,0,0
+548331,2012,Classical IPL,Pre-Impact Era,Punjab Kings,163,6,8.15,3,13,41,64.0,58.0,0,0,0,0
+548332,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,146,4,7.3,5,12,41,66.0,39.0,0,0,0,0
+548334,2012,Classical IPL,Pre-Impact Era,Mumbai Indians,163,6,8.15,4,16,39,90.0,34.0,0,0,0,0
+548336,2012,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,189,3,9.45,6,17,37,70.0,82.0,1,0,0,0
+548339,2012,Classical IPL,Pre-Impact Era,Punjab Kings,168,3,8.4,7,12,44,56.0,68.0,0,0,0,0
+548342,2012,Classical IPL,Pre-Impact Era,Delhi Capitals,207,5,10.35,9,22,54,99.0,54.0,1,1,0,0
+548343,2012,Classical IPL,Pre-Impact Era,Punjab Kings,156,8,7.8,4,14,43,78.0,35.0,0,0,0,0
+548344,2012,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,190,4,9.5,9,18,46,88.0,56.0,1,0,0,0
+548345,2012,Classical IPL,Pre-Impact Era,Delhi Capitals,152,6,7.6,5,13,42,63.0,47.0,0,0,0,0
+548347,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,139,5,6.95,2,8,43,55.0,41.0,0,0,0,0
+548349,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,141,6,7.05,1,16,56,48.0,37.0,0,0,0,0
+548350,2012,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,158,5,7.9,8,11,33,89.0,36.0,0,0,0,0
+548354,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,177,6,8.85,6,18,64,62.0,51.0,0,0,0,0
+548355,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,173,8,8.65,8,13,52,71.0,50.0,0,0,0,0
+548357,2012,Classical IPL,Pre-Impact Era,Delhi Capitals,153,9,7.65,4,13,50,58.0,45.0,0,0,0,0
+548360,2012,Classical IPL,Pre-Impact Era,Mumbai Indians,141,6,7.05,3,12,25,70.0,46.0,0,0,0,0
+548361,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,126,6,6.3,2,12,28,61.0,37.0,0,0,0,0
+548363,2012,Classical IPL,Pre-Impact Era,Mumbai Indians,182,1,9.1,7,19,49,83.0,50.0,1,0,0,0
+548364,2012,Classical IPL,Pre-Impact Era,Delhi Capitals,114,5,5.7,3,4,27,51.0,36.0,0,0,0,0
+548367,2012,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,171,6,8.55,8,12,40,67.0,64.0,0,0,0,0
+548368,2012,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,158,6,7.9,7,13,50,62.0,46.0,0,0,0,0
+548369,2012,Classical IPL,Pre-Impact Era,Punjab Kings,136,8,6.8,1,19,47,52.0,37.0,0,0,0,0
+548370,2012,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,140,7,7.0,3,12,32,62.0,46.0,0,0,0,0
+548371,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,120,7,6.0,6,9,25,52.0,43.0,0,0,0,0
+548372,2012,Classical IPL,Pre-Impact Era,Royal Challengers Bengaluru,215,1,10.75,14,18,42,95.0,78.0,1,1,0,0
+548374,2012,Classical IPL,Pre-Impact Era,Punjab Kings,141,8,7.05,4,16,20,64.0,57.0,0,0,0,0
+548377,2012,Classical IPL,Pre-Impact Era,Rajasthan Royals,162,6,8.1,6,13,31,75.0,56.0,0,0,0,0
+548378,2012,Classical IPL,Pre-Impact Era,Kolkata Knight Riders,162,4,8.1,6,14,48,51.0,63.0,0,0,0,0
+548379,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,187,5,9.35,6,23,30,84.0,73.0,1,0,0,0
+548380,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,222,5,11.1,9,24,52,110.0,60.0,1,1,1,0
+548381,2012,Classical IPL,Pre-Impact Era,Chennai Super Kings,190,3,9.5,8,13,54,82.0,54.0,1,0,0,0
+597998,2013,Analytical IPL,Pre-Impact Era,Delhi Capitals,128,10,6.4,1,15,45,51.0,32.0,0,0,0,0
+597999,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,156,5,7.8,6,18,31,69.0,56.0,0,0,0,0
+598001,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,165,7,8.25,5,14,45,82.0,38.0,0,0,0,0
+598002,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,148,6,7.4,7,10,41,55.0,52.0,0,0,0,0
+598004,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,130,8,6.5,1,11,40,54.0,36.0,0,0,0,0
+598005,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,144,6,7.2,2,17,35,65.0,44.0,0,0,0,0
+598006,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,209,5,10.45,10,21,38,100.0,71.0,1,1,0,0
+598007,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,138,10,6.96,1,15,43,73.0,22.0,0,0,0,0
+598008,2013,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,154,8,7.7,2,17,44,69.0,41.0,0,0,0,0
+598010,2013,Analytical IPL,Pre-Impact Era,Delhi Capitals,114,8,5.7,3,7,29,43.0,42.0,0,0,0,0
+598012,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,165,6,8.25,4,13,33,82.0,50.0,0,0,0,0
+598013,2013,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,180,4,9.0,4,22,48,61.0,71.0,1,0,0,0
+598014,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,124,10,6.59,2,12,34,54.0,36.0,0,0,0,0
+598016,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,157,9,7.85,3,16,35,64.0,58.0,0,0,0,0
+598017,2013,Analytical IPL,Pre-Impact Era,Delhi Capitals,152,5,7.6,2,17,43,51.0,58.0,0,0,0,0
+598019,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,179,3,8.95,5,17,58,67.0,54.0,0,0,0,0
+598020,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,169,4,8.45,3,19,39,77.0,53.0,0,0,0,0
+598021,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,123,9,6.15,4,9,36,56.0,31.0,0,0,0,0
+598022,2013,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,119,9,5.95,4,10,47,42.0,30.0,0,0,0,0
+598023,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,117,10,5.95,2,14,31,70.0,16.0,0,0,0,0
+598024,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,161,4,8.05,8,11,24,83.0,54.0,0,0,0,0
+598026,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,185,4,9.25,7,12,55,76.0,54.0,1,0,0,0
+598028,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,171,4,8.55,7,18,53,50.0,68.0,0,0,0,0
+598029,2013,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,159,6,7.95,4,16,61,51.0,47.0,0,0,0,0
+598030,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,159,6,7.95,4,17,40,56.0,63.0,0,0,0,0
+598031,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,149,6,7.45,4,15,45,66.0,38.0,0,0,0,0
+598032,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,144,9,7.2,2,16,29,63.0,52.0,0,0,0,0
+598033,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,194,7,9.7,8,18,52,91.0,51.0,1,0,0,0
+598034,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,200,3,10.0,6,20,67,84.0,49.0,1,1,0,0
+598036,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,171,6,8.55,5,15,55,61.0,55.0,0,0,0,0
+598037,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,174,3,8.7,9,14,36,66.0,72.0,0,0,0,0
+598039,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,129,4,6.45,2,12,41,48.0,40.0,0,0,0,0
+598040,2013,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,136,7,6.8,4,14,37,46.0,53.0,0,0,0,0
+598041,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,186,4,9.3,8,14,36,80.0,70.0,1,0,0,0
+598043,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,132,6,6.6,2,11,34,68.0,30.0,0,0,0,0
+598044,2013,Analytical IPL,Pre-Impact Era,Delhi Capitals,80,10,4.17,1,4,26,44.0,10.0,0,0,0,0
+598045,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,174,5,8.7,9,15,31,80.0,63.0,0,0,0,0
+598046,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,139,5,6.95,6,11,32,50.0,57.0,0,0,0,0
+598048,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,161,6,8.05,7,10,40,58.0,63.0,0,0,0,0
+598049,2013,Analytical IPL,Pre-Impact Era,Delhi Capitals,154,4,7.7,2,19,42,59.0,53.0,0,0,0,0
+598050,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,170,6,8.5,4,20,41,65.0,64.0,0,0,0,0
+598051,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,223,3,11.15,10,21,50,86.0,87.0,1,1,1,0
+598052,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,145,6,7.25,2,12,37,70.0,38.0,0,0,0,0
+598054,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,183,4,9.15,6,19,40,59.0,84.0,1,0,0,0
+598056,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,150,7,7.5,5,14,37,61.0,52.0,0,0,0,0
+598057,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,115,9,5.75,2,5,22,62.0,31.0,0,0,0,0
+598058,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,141,4,7.05,0,16,37,63.0,41.0,0,0,0,0
+598059,2013,Analytical IPL,Pre-Impact Era,Delhi Capitals,120,7,6.0,2,10,40,50.0,30.0,0,0,0,0
+598060,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,178,3,8.9,5,18,52,79.0,47.0,0,0,0,0
+598062,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,168,4,8.4,5,11,47,62.0,59.0,0,0,0,0
+598063,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,166,8,8.3,6,15,49,83.0,34.0,0,0,0,0
+598064,2013,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,190,3,9.5,6,21,58,75.0,57.0,1,0,0,0
+598065,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,136,9,6.8,2,7,21,69.0,46.0,0,0,0,0
+598066,2013,Analytical IPL,Pre-Impact Era,Punjab Kings,183,8,9.15,5,24,35,96.0,52.0,1,0,0,0
+598069,2013,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,130,7,6.5,3,9,33,56.0,41.0,0,0,0,0
+598070,2013,Analytical IPL,Pre-Impact Era,Chennai Super Kings,192,1,9.6,7,17,47,78.0,67.0,1,0,0,0
+598071,2013,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,132,7,6.6,4,11,27,50.0,55.0,0,0,0,0
+598072,2013,Analytical IPL,Pre-Impact Era,Rajasthan Royals,165,6,8.25,1,22,42,62.0,61.0,0,0,0,0
+598073,2013,Analytical IPL,Pre-Impact Era,Mumbai Indians,148,9,7.4,3,18,34,66.0,48.0,0,0,0,0
+729279,2014,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,163,5,8.15,5,14,31,79.0,53.0,0,0,0,0
+729281,2014,Analytical IPL,Pre-Impact Era,Delhi Capitals,145,4,7.25,4,9,30,52.0,63.0,0,0,0,0
+729283,2014,Analytical IPL,Pre-Impact Era,Chennai Super Kings,205,4,10.25,10,15,70,75.0,60.0,1,1,0,0
+729285,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,133,6,6.65,2,6,41,49.0,43.0,0,0,0,0
+729287,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,115,9,5.75,0,8,49,43.0,23.0,0,0,0,0
+729289,2014,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,166,5,8.3,2,16,31,81.0,54.0,0,0,0,0
+729291,2014,Analytical IPL,Pre-Impact Era,Rajasthan Royals,191,5,9.55,10,17,54,89.0,48.0,1,0,0,0
+729293,2014,Analytical IPL,Pre-Impact Era,Chennai Super Kings,177,7,8.85,5,14,34,77.0,66.0,0,0,0,0
+729295,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,193,6,9.65,13,14,43,109.0,41.0,1,0,0,0
+729297,2014,Analytical IPL,Pre-Impact Era,Chennai Super Kings,140,6,7.0,3,10,51,50.0,39.0,0,0,0,0
+729299,2014,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,150,7,7.5,6,7,42,64.0,44.0,0,0,0,0
+729301,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,184,1,9.2,8,16,55,63.0,66.0,1,0,0,0
+729303,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,141,7,7.05,4,12,31,77.0,33.0,0,0,0,0
+729305,2014,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,70,10,4.67,1,6,22,48.0,,0,0,0,0
+729307,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,132,9,6.6,2,12,51,60.0,21.0,0,0,0,0
+729309,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,125,7,6.25,3,10,37,32.0,56.0,0,0,0,0
+729311,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,145,5,7.25,4,9,37,61.0,47.0,0,0,0,0
+729313,2014,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,124,8,6.2,4,8,44,54.0,26.0,0,0,0,0
+729315,2014,Analytical IPL,Pre-Impact Era,Rajasthan Royals,152,5,7.6,1,17,45,61.0,46.0,0,0,0,0
+729317,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,172,5,8.6,5,11,44,73.0,55.0,0,0,0,0
+733973,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,168,5,8.4,6,16,36,90.0,42.0,0,0,0,0
+733975,2014,Analytical IPL,Pre-Impact Era,Delhi Capitals,152,5,7.6,4,14,46,48.0,58.0,0,0,0,0
+733977,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,155,6,7.75,6,12,47,59.0,49.0,0,0,0,0
+733979,2014,Analytical IPL,Pre-Impact Era,Rajasthan Royals,170,6,8.5,6,12,50,66.0,54.0,0,0,0,0
+733981,2014,Analytical IPL,Pre-Impact Era,Delhi Capitals,178,5,8.9,8,16,46,76.0,56.0,0,0,0,0
+733983,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,187,5,9.35,8,14,50,69.0,68.0,1,0,0,0
+733985,2014,Analytical IPL,Pre-Impact Era,Delhi Capitals,160,5,8.0,6,13,29,74.0,57.0,0,0,0,0
+733987,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,231,4,11.55,13,24,38,115.0,78.0,1,1,1,0
+733989,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,134,9,6.7,0,15,50,52.0,32.0,0,0,0,0
+733991,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,198,8,9.9,7,19,64,76.0,58.0,1,0,0,0
+733995,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,157,6,7.85,8,10,42,57.0,58.0,0,0,0,0
+733997,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,149,8,7.45,2,17,49,67.0,33.0,0,0,0,0
+733999,2014,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,190,5,9.5,12,15,31,75.0,84.0,1,0,0,0
+734001,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,157,3,7.85,5,16,43,60.0,54.0,0,0,0,0
+734003,2014,Analytical IPL,Pre-Impact Era,Rajasthan Royals,148,8,7.4,7,10,42,72.0,34.0,0,0,0,0
+734005,2014,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,186,4,9.3,12,11,34,74.0,78.0,1,0,0,0
+734007,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,205,5,10.25,12,14,55,72.0,78.0,1,1,0,0
+734009,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,141,5,7.05,4,11,37,62.0,42.0,0,0,0,0
+734011,2014,Analytical IPL,Pre-Impact Era,Rajasthan Royals,201,6,10.05,12,13,52,89.0,60.0,1,1,0,0
+734013,2014,Analytical IPL,Pre-Impact Era,Chennai Super Kings,138,4,6.9,4,10,39,68.0,31.0,0,0,0,0
+734015,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,142,8,7.1,4,13,41,68.0,33.0,0,0,0,0
+734017,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,178,3,8.9,9,12,42,80.0,56.0,0,0,0,0
+734019,2014,Analytical IPL,Pre-Impact Era,Delhi Capitals,164,7,8.2,5,16,55,66.0,43.0,0,0,0,0
+734021,2014,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,160,6,8.0,6,13,25,80.0,55.0,0,0,0,0
+734023,2014,Analytical IPL,Pre-Impact Era,Chennai Super Kings,154,4,7.7,9,8,35,71.0,48.0,0,0,0,0
+734025,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,156,8,7.8,7,12,48,59.0,49.0,0,0,0,0
+734027,2014,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,195,4,9.75,7,20,45,96.0,54.0,1,0,0,0
+734029,2014,Analytical IPL,Pre-Impact Era,Chennai Super Kings,185,3,9.25,10,15,60,57.0,68.0,1,0,0,0
+734031,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,173,10,8.87,3,20,65,84.0,24.0,0,0,0,0
+734033,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,179,4,8.95,6,16,53,67.0,59.0,0,0,0,0
+734035,2014,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,154,6,7.7,6,10,34,67.0,53.0,0,0,0,0
+734037,2014,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,160,7,8.0,5,19,49,72.0,39.0,0,0,0,0
+734039,2014,Analytical IPL,Pre-Impact Era,Delhi Capitals,115,10,6.33,0,15,44,59.0,12.0,0,0,0,0
+734041,2014,Analytical IPL,Pre-Impact Era,Rajasthan Royals,189,4,9.45,9,17,35,99.0,55.0,1,0,0,0
+734043,2014,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,163,8,8.15,6,17,55,57.0,51.0,0,0,0,0
+734045,2014,Analytical IPL,Pre-Impact Era,Mumbai Indians,173,8,8.65,9,14,53,74.0,46.0,0,0,0,0
+734047,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,226,6,11.3,13,19,70,97.0,59.0,1,1,1,0
+734049,2014,Analytical IPL,Pre-Impact Era,Punjab Kings,199,4,9.95,10,17,32,99.0,68.0,1,0,0,0
+829705,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,168,3,8.4,7,18,37,64.0,67.0,0,0,0,0
+829707,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,150,7,7.5,3,13,59,57.0,34.0,0,0,0,0
+829709,2015,Analytical IPL,Pre-Impact Era,Rajasthan Royals,162,7,8.1,7,10,35,75.0,52.0,0,0,0,0
+829711,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,209,4,10.45,14,16,49,94.0,66.0,1,1,0,0
+829713,2015,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,177,6,8.85,3,23,53,69.0,55.0,0,0,0,0
+829715,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,184,3,9.2,10,12,51,68.0,65.0,1,0,0,0
+829717,2015,Analytical IPL,Pre-Impact Era,Punjab Kings,177,5,8.85,4,21,57,70.0,50.0,0,0,0,0
+829719,2015,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,166,10,8.37,7,15,47,67.0,52.0,0,0,0,0
+829721,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,164,6,8.2,8,17,31,52.0,81.0,0,0,0,0
+829723,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,165,9,8.25,5,19,69,52.0,44.0,0,0,0,0
+829725,2015,Analytical IPL,Pre-Impact Era,Punjab Kings,165,7,8.25,10,7,41,74.0,50.0,0,0,0,0
+829727,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,127,5,6.35,4,11,35,55.0,37.0,0,0,0,0
+829729,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,183,7,9.15,10,14,31,101.0,51.0,1,0,0,0
+829731,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,167,4,8.35,9,9,40,81.0,46.0,0,0,0,0
+829733,2015,Analytical IPL,Pre-Impact Era,Punjab Kings,155,9,7.75,7,10,48,64.0,43.0,0,0,0,0
+829735,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,156,4,7.8,3,18,39,67.0,50.0,0,0,0,0
+829737,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,209,7,10.45,10,23,48,85.0,76.0,1,1,0,0
+829739,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,146,8,7.3,5,13,34,69.0,43.0,0,0,0,0
+829741,2015,Analytical IPL,Pre-Impact Era,Rajasthan Royals,191,6,9.55,8,16,43,93.0,55.0,1,0,0,0
+829745,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,181,8,9.05,10,17,45,89.0,47.0,1,0,0,0
+829747,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,190,4,9.5,11,13,45,92.0,53.0,1,0,0,0
+829749,2015,Analytical IPL,Pre-Impact Era,Rajasthan Royals,130,9,6.5,3,10,48,52.0,30.0,0,0,0,0
+829751,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,157,8,7.85,3,16,46,66.0,45.0,0,0,0,0
+829753,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,192,3,9.6,7,19,54,84.0,54.0,1,0,0,0
+829757,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,95,10,5.18,1,8,38,47.0,10.0,0,0,0,0
+829759,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,150,6,7.5,3,17,56,48.0,46.0,0,0,0,0
+829761,2015,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,171,7,8.55,6,16,50,59.0,62.0,0,0,0,0
+829765,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,134,6,6.7,3,12,53,46.0,35.0,0,0,0,0
+829767,2015,Analytical IPL,Pre-Impact Era,Punjab Kings,118,8,5.9,3,9,27,47.0,44.0,0,0,0,0
+829769,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,187,5,9.35,6,18,47,73.0,67.0,1,0,0,0
+829773,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,192,7,9.6,6,23,76,67.0,49.0,1,0,0,0
+829775,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,172,3,8.6,4,17,51,72.0,49.0,0,0,0,0
+829777,2015,Analytical IPL,Pre-Impact Era,Rajasthan Royals,189,2,9.45,5,20,43,71.0,75.0,1,0,0,0
+829779,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,148,9,7.4,5,12,37,64.0,47.0,0,0,0,0
+829781,2015,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,167,7,8.35,3,16,55,56.0,56.0,0,0,0,0
+829783,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,152,6,7.6,6,15,44,51.0,57.0,0,0,0,0
+829785,2015,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,226,3,11.3,18,14,68,103.0,55.0,1,1,1,0
+829787,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,201,4,10.05,7,21,56,77.0,68.0,1,1,0,0
+829789,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,158,5,7.9,5,14,44,59.0,55.0,0,0,0,0
+829791,2015,Analytical IPL,Pre-Impact Era,Punjab Kings,183,5,9.15,11,11,45,89.0,49.0,1,0,0,0
+829793,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,163,4,8.15,6,9,41,58.0,64.0,0,0,0,0
+829795,2015,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,235,1,11.75,9,26,39,108.0,88.0,1,1,1,0
+829797,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,157,5,7.85,5,14,36,72.0,49.0,0,0,0,0
+829799,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,185,5,9.25,9,16,56,84.0,45.0,1,0,0,0
+829801,2015,Analytical IPL,Pre-Impact Era,Chennai Super Kings,119,6,5.95,3,10,16,67.0,36.0,0,0,0,0
+829805,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,171,4,8.55,4,18,46,53.0,72.0,0,0,0,0
+829809,2015,Analytical IPL,Pre-Impact Era,Punjab Kings,130,7,6.5,4,11,41,45.0,44.0,0,0,0,0
+829811,2015,Analytical IPL,Pre-Impact Era,Rajasthan Royals,199,6,9.95,7,19,66,80.0,53.0,1,0,0,0
+829813,2015,Analytical IPL,Pre-Impact Era,Delhi Capitals,187,5,9.35,9,14,54,87.0,46.0,1,0,0,0
+829815,2015,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,113,10,5.65,1,8,29,51.0,33.0,0,0,0,0
+829817,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,187,6,9.35,12,11,48,87.0,52.0,1,0,0,0
+829819,2015,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,180,4,9.0,8,15,41,72.0,67.0,1,0,0,0
+829821,2015,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,139,8,6.95,5,11,29,61.0,49.0,0,0,0,0
+829823,2015,Analytical IPL,Pre-Impact Era,Mumbai Indians,202,5,10.1,12,16,61,85.0,56.0,1,1,0,0
+980903,2016,Analytical IPL,Pre-Impact Era,Delhi Capitals,98,10,5.55,3,8,35,57.0,6.0,0,0,0,0
+980907,2016,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,227,4,11.35,14,20,49,107.0,71.0,1,1,1,0
+980909,2016,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,187,5,9.35,8,11,40,98.0,49.0,1,0,0,0
+980913,2016,Analytical IPL,Pre-Impact Era,Punjab Kings,111,9,5.55,2,11,37,36.0,38.0,0,0,0,0
+980915,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,142,7,7.1,5,9,36,58.0,48.0,0,0,0,0
+980921,2016,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,191,5,9.55,7,19,63,80.0,48.0,1,0,0,0
+980923,2016,Analytical IPL,Pre-Impact Era,Mumbai Indians,142,6,7.1,5,9,40,71.0,31.0,0,0,0,0
+980925,2016,Analytical IPL,Pre-Impact Era,Punjab Kings,138,8,6.9,2,10,41,54.0,43.0,0,0,0,0
+980927,2016,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,170,7,8.5,7,12,49,63.0,58.0,0,0,0,0
+980933,2016,Analytical IPL,Pre-Impact Era,Delhi Capitals,164,4,8.2,5,12,41,69.0,54.0,0,0,0,0
+980935,2016,Analytical IPL,Pre-Impact Era,Punjab Kings,143,6,7.15,6,9,35,68.0,40.0,0,0,0,0
+980941,2016,Analytical IPL,Pre-Impact Era,Mumbai Indians,189,6,9.45,7,18,39,101.0,49.0,1,0,0,0
+980947,2016,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,174,5,8.7,3,17,59,67.0,48.0,0,0,0,0
+980951,2016,Analytical IPL,Pre-Impact Era,Delhi Capitals,186,8,9.3,6,17,37,83.0,66.0,1,0,0,0
+980953,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,194,5,9.7,8,19,49,92.0,53.0,1,0,0,0
+980959,2016,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,185,7,9.25,7,18,40,72.0,73.0,1,0,0,0
+980963,2016,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,164,3,8.2,5,13,40,81.0,43.0,0,0,0,0
+980971,2016,Analytical IPL,Pre-Impact Era,Punjab Kings,181,5,9.05,5,15,45,74.0,62.0,1,0,0,0
+980973,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,177,3,8.85,4,20,51,65.0,61.0,0,0,0,0
+980977,2016,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,175,6,8.75,3,15,56,57.0,62.0,0,0,0,0
+980981,2016,Analytical IPL,Pre-Impact Era,Royal Challengers Bengaluru,151,4,7.55,9,8,25,66.0,60.0,0,0,0,0
+980983,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,146,8,7.3,2,14,51,62.0,33.0,0,0,0,0
+980985,2016,Analytical IPL,Pre-Impact Era,Mumbai Indians,124,9,6.2,8,5,21,59.0,44.0,0,0,0,0
+980991,2016,Analytical IPL,Pre-Impact Era,Punjab Kings,179,4,8.95,3,23,47,74.0,58.0,0,0,0,0
+980993,2016,Analytical IPL,Pre-Impact Era,Mumbai Indians,206,4,10.3,14,13,45,99.0,62.0,1,1,0,0
+980995,2016,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,183,5,9.15,6,16,51,73.0,59.0,1,0,0,0
+981003,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,158,7,7.9,3,15,46,69.0,43.0,0,0,0,0
+981009,2016,Analytical IPL,Pre-Impact Era,Kolkata Knight Riders,171,6,8.55,5,13,48,93.0,30.0,0,0,0,0
+981011,2016,Analytical IPL,Pre-Impact Era,Delhi Capitals,138,8,6.9,3,9,43,55.0,40.0,0,0,0,0
+981015,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,162,8,8.1,7,14,43,66.0,53.0,0,0,0,0
+981019,2016,Analytical IPL,Pre-Impact Era,Sunrisers Hyderabad,208,7,10.4,10,20,59,81.0,68.0,1,1,0,0
